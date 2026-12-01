@@ -1,0 +1,185 @@
+@layer setting{
+    :root{
+        /* =====================================================
+            1. PRIMITIVOS (Paleta base institucional y neutros)
+        ===================================================== */
+        --color-blanco: #FFFFFF;
+        --color-negro: #373737;
+        --color-negro-negro: #000000;
+        /*---------- Primario ----------*/
+        --color-primario-claro-1: #E7ECFF;
+        --color-primario-claro-2: #BDDEFF;
+        --color-primario-claro-3: #83C5FF;
+        --color-primario-claro-4: #649AFD;
+        --color-primario-claro-5: #426FE0;
+        --color-primario: #0F5AC4;
+        --color-primario-oscuro-1: #0046A8;
+        --color-primario-oscuro-2: #01328c;
+        --color-primario-oscuro-3: #012c6e;
+        --color-primario-oscuro-4: #012C50;
+        /*---------- Exito ----------*/
+        --color-exito-claro-1: #E8F5E9;
+        --color-exito-claro-2: #C8E6C9;
+        --color-exito-claro-3: #A5D6A7;
+        --color-exito-claro-4: #81C784;
+        --color-exito-claro-5: #66BB6A;
+        --color-exito: #4CAF50;
+        --color-exito-oscuro-1: #43A047;
+        --color-exito-oscuro-2: #388E3C;
+        --color-exito-oscuro-3: #2E7D32;
+        --color-exito-oscuro-4: #1B5E20;
+        /*---------- Info ----------*/
+        --color-info-claro-1: #E3F2FD;
+        --color-info-claro-2: #BBDEFB;
+        --color-info-claro-3: #90CAF9;
+        --color-info-claro-4: #64B5F6;
+        --color-info-claro-5: #42A5F5;
+        --color-info: #2196F3;
+        --color-info-oscuro-1: #1E88E5;
+        --color-info-oscuro-2: #1976D2;
+        --color-info-oscuro-3: #1565C0;
+        --color-info-oscuro-4: #0D47A1;
+        /*---------- Error ----------*/
+        --color-error-claro-1: #FFD8D8;
+        --color-error-claro-2: #FFB6BE;
+        --color-error-claro-3: #FF5D63;
+        --color-error-claro-4: #FF2930;
+        --color-error-claro-5: #FE070E;
+        --color-error: #C10101;
+        --color-error-oscuro-1: #B0020A;
+        --color-error-oscuro-2: #A50000;
+        --color-error-oscuro-3: #7E000A;
+        --color-error-oscuro-4: #570002;
+        /*---------- Advertencia ----------*/
+        --color-advertencia-claro-1: #FFFAF2;
+        --color-advertencia-claro-2: #FFECD0;
+        --color-advertencia-claro-3: #FFDAA8;
+        --color-advertencia-claro-4: #FFC978;
+        --color-advertencia-claro-5: #FFB13F;
+        --color-advertencia: #FA9B13;
+        --color-advertencia-oscuro-1: #F28700;
+        --color-advertencia-oscuro-2: #E07003;
+        --color-advertencia-oscuro-3: #C95E05;
+        --color-advertencia-oscuro-4: #A94E06;
+        /*---------- Gris ----------*/
+        --color-gris-50: #F2F2F2;
+        --color-gris-100: #E6E6E6;
+        --color-gris-200: #CCCCCC;
+        --color-gris-300: #B3B3B3;
+        --color-gris-400: #999999;
+        --color-gris-500: #808080;
+        --color-gris-600: #666666;
+        --color-gris-700: #4D4D4D;
+        --color-gris-800: #333333;
+        --color-gris-900: #1A1A1A;
+        /*---------- Paleta extendida ----------*/
+        /*---------- Amarillo ----------*/
+        --color-amarillo-50: #FFFBEB;
+        --color-amarillo-100: #FFF1C2;
+        --color-amarillo-200: #FFE8A3;
+        --color-amarillo-300: #FFBE5C;
+        --color-amarillo-400: #E5A000;
+        --color-amarillo-500: #BF6A02;
+        --color-amarillo-600: #975102;
+        --color-amarillo-700: #682D03;
+        --color-amarillo-800: #522504;
+        --color-amarillo-900: #401B01;
+        /*---------- Morado ----------*/
+        --color-morado-50: #EFE5FD;
+        --color-morado-100: #D4BFF9;
+        --color-morado-200: #B794F6;
+        --color-morado-300: #9965F4;
+        --color-morado-400: #7E3FF2;
+        --color-morado-500: #6002EE;
+        --color-morado-600: #5300E8;
+        --color-morado-700: #3900D3;
+        --color-morado-800: #1600AC;
+        --color-morado-900: #000080;
+        /*---------- Data visual ----------*/
+        --color-grafico-1: #FA4D56;
+        --color-grafico-2: #6929C4;
+        --color-grafico-3: #198038;
+        --color-grafico-4: #009D9A;
+        --color-grafico-5: #000070;
+        --color-grafico-6: #D3354F;
+        --color-grafico-7: #FAE250;
+        --color-grafico-8: #C9EE63;
+        --color-grafico-9: #61B258;
+        --color-grafico-10: #70D1F0;
+        --color-grafico-11: #4A62D1;
+        --color-grafico-12: #A56EFF;
+        --color-grafico-13: #DD45DF;
+        --color-grafico-14: #F1C0D3;
+        --color-grafico-15: #F9D9B6;
+        --color-grafico-16: #FEFACD;
+        --color-grafico-17: #BDFDC8;
+        --color-grafico-18: #D7BFFA;
+        /*---------- Data visual un color ----------*/
+        --color-grafico-cualitativa-1: #FA4D56;
+        --color-grafico-cualitativa-2: #6929C4;
+        --color-grafico-cualitativa-3: #198038;
+        --color-grafico-cualitativa-4: #009D9A;
+        --color-grafico-cualitativa-5: #000070;
+        --color-grafico-cualitativa-6: #D3354F;
+        --color-grafico-cualitativa-7: #FAE250;
+        --color-grafico-cualitativa-8: #C9EE63;
+        --color-grafico-cualitativa-9: #61B258;
+        --color-grafico-cualitativa-10: #70D1F0;
+        --color-grafico-cualitativa-11: #4A62D1;
+        --color-grafico-cualitativa-12: #A56EFF;
+        --color-grafico-cualitativa-13: #DD45DF;
+        --color-grafico-cualitativa-14: #F1C0D3;
+        --color-grafico-cualitativa-15: #F9D9B6;
+        --color-grafico-cualitativa-16: #FEFACD;
+        --color-grafico-cualitativa-17: #BDFDC8;
+        --color-grafico-cualitativa-18: #D7BFFA;
+        --color-grafico-secuencial-1: #001141;
+        --color-grafico-secuencial-2: #001D6C;
+        --color-grafico-secuencial-3: #002D9C;
+        --color-grafico-secuencial-4: #0043CE;
+        --color-grafico-secuencial-5: #0F62FE;
+        --color-grafico-secuencial-6: #4589FF;
+        --color-grafico-secuencial-7: #78A9FF;
+        --color-grafico-secuencial-8: #A6C8FF;
+        --color-grafico-secuencial-9: #D0E2FF;
+        --color-grafico-secuencial-10: #EDF5FF;
+        --color-grafico-grupo-1: #000070;
+        --color-grafico-grupo-2: #6929C4;
+        --color-grafico-grupo-3: #009D9A;
+        --color-grafico-grupo-4: #D7BFFA;
+        --color-grafico-divergente-1: #294090;
+        --color-grafico-divergente-2: #3A6EAE;
+        --color-grafico-divergente-3: #5D9BC7;
+        --color-grafico-divergente-4: #88C3DC;
+        --color-grafico-divergente-5: #B9E1EE;
+        --color-grafico-divergente-6: #E8EAC5;
+        --color-grafico-divergente-7: #FFD581;
+        --color-grafico-divergente-8: #FFAA5C;
+        --color-grafico-divergente-9: #F97145;
+        --color-grafico-divergente-10: #DC2D2A;
+        --color-grafico-divergente-11: #9D0024;
+
+        /* =====================================================
+            2. Alias de compatibilidad (evitar en código nuevo)
+        ===================================================== */
+
+        /* =====================================================
+            3. TOKENS SEMÁNTICOS - TEMA LIGHT (Por defecto)
+        ===================================================== */
+        color-scheme:light;
+
+    }
+    /* =====================================================
+        4. TEMA DARK (Activado por atributo o sistema)
+    ===================================================== */
+    :root[data-theme='dark']{
+        color-scheme:dark;
+    }
+
+    /* =====================================================
+        5. TEMA ALTO CONTRASTE (Light / Dark High Contrast)
+    ===================================================== */
+    :root[data-contrast='high']{
+        color-scheme:dark;
+    }
+}

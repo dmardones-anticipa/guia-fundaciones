@@ -1,0 +1,18 @@
+@layer base{
+    a{
+        &:hover{
+        }
+        &:focus-visible{
+        }
+    }
+    label{
+    }
+    fieldset{
+    }
+    legend{
+    }
+    hr{
+    }
+    ul, ol{
+    }
+}

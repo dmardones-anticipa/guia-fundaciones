@@ -1,6 +1,66 @@
 @layer setting{
     :root{
+        /* Fonts a utiliazr */
+        --font-size-sm:0.875rem;    /* 14px */
+        --font-size:16px;           /* 16px */
+        --font-size-md:1.18755rem;  /* 19px */
+        --font-size-lg:2rem;        /* 32px */
+        --font-size-xl:2.25rem;     /* 36px */
+        --font-size-xxl:3rem;       /* 48px */
+
+        --font-family:'Roboto', sans-serif;
+        --lineHeight:1.375rem;
+
         /* Tamaños de contenedores */
         --max-width:1280px;
+
+        /* Dashboard */
+        --dsh-header-height:5.625rem;   /* 90px */
+        --navbar-width:286px;
+
+        /* Espaciados */
+        --spacing-xs:0.25rem;   /* 4px */
+        --spacing-sm:0.5rem;    /* 8px */
+        --spacing-ls:0.75rem;   /* 12px */
+        --spacing-md:1rem;      /* 16px */
+        --spacing-lg:1.5rem;    /* 24px */
+        --spacing-xl:2.25rem;   /* 36px */
+        --spacing-xxl:4rem;     /* 64px */
+
+        /* Bordes */
+        --border-small:1px solid;
+        --border-medium:2px solid;
+        --border-large:3px solid;
+
+        /* Border Radius */
+        --border-radius-none:0px;
+        --border-radius-small:4px;
+        --border-radius-medium:8px;
+        --border-radius-large:16px;
+
+        /* Shadows */
+        --shadow-small:
+            0px 0.47px 1.41px 0.47px rgba(0 0 0/ 15%),
+            0px 0.47px 0.94px 0px rgba(0 0 0/ 30%);
+        --shadow-medium:
+            0px 0.94px 2.83px 0.94px rgba(0 0 0/ 15%),
+            0px 0.47px 0.94px 0px rgba(0 0 0/ 30%);
+        --shadow-large:
+            0px 0.47px 1.41px 0px rgba(0 0 0/ 30%),
+            0px 1.89px 3.77px 1.41px rgba(0 0 0/ 15%);
+
+        /* Tiempos de animaciones */
+        --transition-fast:0.2s ease-in-out;
+        --transition-medium:0.3s ease-in-out;
+        --transition-slow:0.4s ease-in-out;
+    }
+    :root[data-size='small']{
+        --font-size:14px;
+    }
+    :root[data-size='meium']{
+        --font-size:16px;
+    }
+    :root[data-size='large']{
+        --font-size:19px;
     }
 }

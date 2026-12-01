@@ -1,2 +1,19 @@
-@layer layouts{
+@layer layout{
+    html{
+        font-size:var(--font-size);
+        line-height:var(--lineHeight);
+    }
+    body{
+        width:100%;
+        display:grid;
+        grid-template-rows: auto 1fr auto;
+        background:var(--bg-main);
+        color:var(--clr-main);
+        font-family: 'Roboto', sans-serif;
+        font-size:var(--font-size);
+        line-height:var(--lineHeight);
+        &.dashboard{
+            grid-template-rows:auto 1fr auto;
+        }
+    }
 }

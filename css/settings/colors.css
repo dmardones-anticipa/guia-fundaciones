@@ -167,7 +167,10 @@
             3. TOKENS SEMÁNTICOS - TEMA LIGHT (Por defecto)
         ===================================================== */
         color-scheme:light;
-
+        --bg-header:var(--color-blanco);
+        --clr-header:var(--color-negro);
+        --bdr-header:var(--color-gris-200);
+        --clr-header-hover:var(--color-azul-500);
     }
     /* =====================================================
         4. TEMA DARK (Activado por atributo o sistema)

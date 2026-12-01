@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Configuración y variables de tema */
+@import "./settings/colors.css";
+@import "./settings/variables.css";
+
+/* Reset del navegador */
+@import "./reset.css";
+
+/* Estilos base y tipografía semáctica */
+@import "./base/typografy.css";
+@import "./base/selectors.css";
+@import "./base/tables.css";
+
+@import "./layouts/layouts.css";
+@import "./layouts/header.css";
+@import "./layouts/navbar.css";
+@import "./layouts/main.css";
+@import "./layouts/footer.css";
+
+@import "./components/breadcrumbs.css";
+@import "./components/buttons.css";
+@import "./components/cards.css";
+@import "./components/forms.css";
+
+@import "./utilities/helpers.css";
+
+@layer setting, reset, base, layout, components, utilities;

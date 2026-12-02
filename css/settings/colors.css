@@ -170,7 +170,13 @@
         --bg-header:var(--color-blanco);
         --clr-header:var(--color-negro);
         --bdr-header:var(--color-gris-200);
+        --clr-header-icon:var(--color-gris-300);
         --clr-header-hover:var(--color-azul-500);
+
+        --bdr-main:var(--color-gris-300);
+
+        --bg-footer:var(--color-primario-oscuro-4);
+        --clr-footer:var(--color-blanco);
     }
     /* =====================================================
         4. TEMA DARK (Activado por atributo o sistema)

@@ -84,7 +84,6 @@
             }
         }
         & .header__nav{
-            flex-grow:1;
             max-width:var(--max-width);
             width:100%;
             min-width:0;
@@ -196,6 +195,26 @@
             justify-content:flex-end;
             align-self:center;
             gap:var(--spacing-sm);
+            & .accesButton{
+                width:fit-content;
+                height:2.5rem;
+                padding-inline:1rem;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                gap:0.25rem;
+                border:var(--border-small) var(--bdr-header);
+                border-radius:0.25rem;
+                cursor:pointer;
+                & input{ display:none; }
+                & span{
+                    color:var(--clr-header);
+                    font-size:1.25rem !important;
+                }
+                & p{
+                    color:var(--color-alter);
+                }
+            }
             & .acces{
                 width:2.25rem;
                 height:2.5rem;

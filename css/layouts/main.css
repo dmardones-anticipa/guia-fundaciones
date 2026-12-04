@@ -1,2 +1,99 @@
 @layer layouts{
+    main{
+        margin-bottom:var(--spacing-xxl);
+        display:grid;
+        gap:var(--spacing-xl);
+        align-items:start;
+        grid-auto-rows:max-content;
+        background:var(--bg-main);
+    }
+    section{
+        width:100%;
+        margin-inline:auto;
+        &.block{
+            max-width:100%;
+            padding-block:3rem;
+        }
+        &.banner{
+            max-width:100%;
+        }
+        &.celeste{
+            background:var(--bg-main-celeste);
+        }
+    }
+    .bodySection{
+        max-width:var(--max-width);
+        width:100%;
+        margin-inline:auto;
+        padding-inline:var(--spacing-md);
+        display:grid;
+        gap:var(--spacing-lg);
+    }
+    .rowS{
+        width:100%;
+        display:flex;
+        flex-wrap:wrap;
+        gap:var(--spacing-md);
+        & > :not(.btnClaveunica){
+            flex:1 1 300px;
+            min-width:0;
+        }
+        & > .rowS{
+            width:auto;
+            max-width:100%;
+            float:0 1 auto;
+        }
+        &.start, &.end, &.center{
+            & > *{
+                flex:0 1 auto;
+            }
+        }
+        &.start{ justify-content:flex-start; }
+        &.end{ justify-content:flex-end; }
+        &.center{ justify-content:center; }
+        &.up{ align-items:flex-start; }
+        &.midle{ align-items:center; }
+        &.down{ align-items:flex-end; }
+        &.matriz_1-3{
+            --min-col-width:260px;
+            display:grid;
+            grid-template-columns:
+                minmax(min(100%, var(--min-col-width)), 1fr)
+                minmax(min(100%, var(--min-col-width)), 2fr);
+            align-items:stretch;
+            & > *:not(.btnClaveunica){
+                width:100%;
+                height:100%;
+                min-width:0;
+            }
+            & > .btnClaveunica{
+                width:fit-content;
+            }
+            & > *{
+                width:100%;
+                height:100%;
+                min-width:0;
+            }
+        }
+        &.matriz_3{
+            --min-col-width:260px;
+            display:grid;
+            grid-template-columns:repeat(
+                auto-fit,
+                minmax(
+                    min(
+                        100%, 
+                        max(var(--min-col-width),
+                        calc((100% - var(--spacing-md) * 2) / 3))),
+                        1fr
+                )
+            );
+            align-items:stretch;
+            & > *{
+                width:100%;
+                height:100%;
+                min-width:0;
+            }
+        }
+    }
 }

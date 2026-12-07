@@ -10,13 +10,7 @@
     section{
         width:100%;
         margin-inline:auto;
-        &.block{
-            max-width:100%;
-            padding-block:3rem;
-        }
-        &.banner{
-            max-width:100%;
-        }
+        padding-block:3rem;
         &.celeste{
             background:var(--bg-main-celeste);
         }

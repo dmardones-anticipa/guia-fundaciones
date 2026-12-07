@@ -179,6 +179,9 @@
 
         --bdr-main:var(--color-gris-300);
         --bg-main-celeste:var(--color-primario-claro-1);
+        --clr-title:var(--color-primario);
+        --clr-title-alt:var(--color-primario-oscuro-3);
+        --clt-text:var(--color-gris-800);
 
         --bg-footer:var(--color-primario-oscuro-4);
         --clr-footer:var(--color-blanco);

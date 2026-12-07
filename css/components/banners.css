@@ -1,0 +1,53 @@
+@layer components{
+    .banner{
+        max-width:var(--max-width);
+        width:100%;
+        margin-inline:auto;
+        display:grid;
+        grid-template-columns:60% 40%;
+        align-items:center;
+        gap:1.5rem;
+        flex-wrap:wrap;
+        & .banner__conten{
+            display:grid;
+            gap:1.5rem;
+            & small{
+                color:var(--clr-title);
+                font-size:0.875rem;
+                letter-spacing:2.67px;
+                text-transform:uppercase;
+            }
+            & h1{
+                color:var(--clr-title-alt);
+                font-size:3rem;
+                font-weight:500;
+                line-height:1.12;
+            }
+            & p{
+                color:var(--clr-text);
+            }
+        }
+        & .banner__aside{
+            padding:2rem;
+            display:grid;
+            gap:1.5rem;
+            background:var(--background);
+            border-radius:.5rem;
+            & h3{
+                color:var(--clr-title);
+                font-size:1.5rem;
+                font-weight:500;
+            }
+            & h4{
+                color:var(--clr-title-alt);
+                font-size:1.25rem;
+                font-weight:500;
+            }
+            & .banner__aside__card{
+                padding:1rem;
+                border-radius:.5rem;
+                border:1px solid var(--bdr-header);
+            }
+        }
+    }
+}

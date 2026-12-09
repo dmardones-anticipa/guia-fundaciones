@@ -12,17 +12,20 @@
 @import "./base/selectors.css";
 @import "./base/tables.css";
 
+/* Layouts */
 @import "./layouts/layouts.css";
 @import "./layouts/header.css";
 @import "./layouts/navbar.css";
 @import "./layouts/main.css";
 @import "./layouts/footer.css";
 
+/* Componentes */
 @import "./components/breadcrumbs.css";
 @import "./components/buttons.css";
 @import "./components/cards.css";
 @import "./components/forms.css";
 @import "./components/banners.css";
+@import "./components/steppers.css";
 
 @import "./utilities/helpers.css";
 

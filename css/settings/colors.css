@@ -181,6 +181,7 @@
 
         --bdr-main:var(--color-gris-300);
         --bg-main-celeste:var(--color-primario-claro-1);
+        --bdr-main:var(--color-gris-300);
         --clr-title:var(--color-primario);
         --clr-title-alt:var(--color-primario-oscuro-3);
         --clt-text:var(--color-gris-800);
@@ -188,6 +189,9 @@
         --clr-alert-exit:var(--color-exito-oscuro-3);
         --bg-alert-grifc:var(--color-morado-100);
         --clr-alert-grifc:var(--color-morado-500);
+        --bg-step:var(--color-blanco);
+        --clr-step:var(--color-primario);
+        --bdr-step:var(--color-primario-oscuro-3);
 
         --bg-footer:var(--color-primario-oscuro-4);
         --clr-footer:var(--color-blanco);

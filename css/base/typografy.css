@@ -1,2 +1,23 @@
 @layer base{
+    .title{
+        width:100%;
+        color:var(--clr-title);
+        & :is(h1, h2, h3, h4, h5){
+            margin:0;
+            line-height:1.375;
+        }
+        & :is(h1, h2){ font-weight:500; }
+        & :is(h3, h4, h5, h6){ font-weight:400; }
+        
+        & h1{ font-size:3rem; }
+        & h2{ font-size:2.25rem; }
+        & h3{ font-size:1.5rem; }
+        & h4{ font-size:var(--font-size-md); }
+        & h5{ font-size:var(--font-size-sm); }
+
+        & p{
+            font-size:1.125rem;
+            color:var(--clt-text);
+        }
+    }
 }

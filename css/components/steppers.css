@@ -1,0 +1,149 @@
+@layer components{
+    .steppersWrapper{
+        width:100%;
+        container-name:steppers-container;
+        container-type:inline-size;
+        & > .steppers{
+            --step-size:2rem;
+            --line-thickness:1px;
+
+            counter-reset:step-counter;
+            padding:2rem;
+            position:relative;
+            display:grid;
+            grid-auto-flow:column;
+            grid-auto-columns:minmax(0, 1fr);
+            align-items:start;
+            list-style:none;
+            border:1px solid var(--bdr-main);
+            border-radius:0.5rem;
+            & .step{
+                counter-increment:step-counter;
+                position:relative;
+                display:flex;
+                flex-direction:column;
+                align-items:center;
+                gap:var(--spacing-md);
+                /* Contenedores horizontales */
+                &::before, 
+                &::after{
+                    content:'';
+                    width:50%;
+                    height:var(--line-thickness);
+                    position:absolute;
+                    top:calc((var(--step-size) - var(--line-thickness)) / 2);
+                    background:var(--clr-step);
+                }
+                &::before{ left:0; }
+                &::after{ right:0; }
+
+                &:first-child::before, 
+                &:last-child::after{
+                    display:none;
+                }
+                & .step__number{
+                    flex-shrink:0;
+                    width:var(--step-size);
+                    height:var(--step-size);
+                    display:grid;
+                    place-items:center;
+                    position:relative;
+                    background:var(--bg-step);
+                    color:var(--clr-step);
+                    border-radius:50%;
+                    font-size:0.875rem;
+                    font-weight:600;
+                    z-index:1;
+                    box-shadow:0px 0px 0px 8px var(--bg-step);
+                    &::before{
+                        content:'';
+                        width:1.5em;
+                        height:1.5em;
+                        background:var(--bg-step);
+                        border:var(--line-thickness) solid var(--clr-step);
+                        position:absolute;
+                        border-radius:50%;
+                        z-index:0;
+                    }
+                    &::after{
+                        content:counter(step-counter);
+                        z-index:2;
+                    }
+                }
+                & .step__label{
+                    padding-inline:var(--spacing-xs);
+                    display:grid;
+                    gap:.25rem;
+                    text-align:center;
+                    & h3{
+                        color:var(--bdr-step);
+                        font-size:1.25rem;
+                        font-weight:500;
+                        text-decoration:underline;
+                    }
+                    & p{
+                        color:var(--clr-text);
+                        font-weight:400;
+                    }
+                }
+                /* Estado activo */
+                &:is(.activ, [aria-current="step"]){
+                    & .step__number{
+                        background:var(--bdr-step);
+                        color:var(--bg-step);
+                    }
+                }
+                /* Estado completado */
+                &.completed{
+                    &::before,
+                    &::after{
+                        background:var(--bdr-step);
+                    }
+                    & .step__number{
+                        background:var(--clr-step);
+                        color:var(--bg-step);
+                        &::before{
+                            background:var(--clr-step);
+                            border-color:var(--bdr-step);
+                        }
+                    }
+                }
+            }
+            /* =====================================================
+            Cambio a vertical cuando el contenedor supera los 600px
+            ===================================================== */
+            @container steppers-container (max-width:768px){
+                & .step{
+                    & .step__number{
+                        /* font-size:var(--font-size-lg, 1rem); */
+                    }
+                }
+            }
+            @container steppers-container (max-width:600px){
+                grid-auto-flow:row;
+                grid-auto-columns:1fr;
+                & .step{
+                    padding-block:var(--spacing-sm);
+                    flex-direction:row;
+                    align-items:baseline;
+                    gap:var(--spacing-md);
+                    &::before,
+                    &::after{
+                        width:var(--line-thickness);
+                        height:50%;
+                        left:calc((var(--step-size) - var(--line-thickness)) / 2);
+                        right:auto;
+                    }
+                    &::before{ top:0; }
+                    &::after{
+                        top:auto;
+                        bottom:0;
+                    }
+                    & .step__label{
+                        padding-inline:0;
+                    }
+                }
+            }
+        }
+    }
+}

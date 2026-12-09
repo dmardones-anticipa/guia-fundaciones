@@ -182,6 +182,8 @@
         --clr-title:var(--color-primario);
         --clr-title-alt:var(--color-primario-oscuro-3);
         --clt-text:var(--color-gris-800);
+        --bd-alert-exit:var(--color-exito-claro-1);
+        --clr-alert-exit:var(--color-exito-oscuro-3);
 
         --bg-footer:var(--color-primario-oscuro-4);
         --clr-footer:var(--color-blanco);

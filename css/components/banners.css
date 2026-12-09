@@ -45,9 +45,44 @@
             }
             & .banner__aside__card{
                 padding:1rem;
+                display:grid;
+                grid-template-columns:2rem 1fr;
+                gap:1rem;
                 border-radius:.5rem;
                 border:1px solid var(--bdr-header);
+                &:nth-child(2){
+                    & .banner__card__icon{
+                        background:var(--bd-alert-exit);
+                        color:var(--clr-alert-exit);
+                    }
+                }
+                &:nth-child(3){
+                    & .banner__card__icon{
+                        background:pink;
+                    }
+                }
+                & .banner__card__icon{
+                    width:2rem;
+                    height:2rem;
+                    display:grid;
+                    place-items:center;
+                    border-radius:50%;
+                }
+                & .banner__card__content{
+                    display:grid;
+                    gap:0.25rem;
+                    & ul{
+                        padding-inline-start:1.5rem;
+                        display:grid;
+                        gap:0.25rem;
+                        & li{
+                            color:var(--clr-title);
+                            text-decoration:underline;
+                        }
+                    }
+                }
             }
         }
     }
 }
+

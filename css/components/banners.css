@@ -39,7 +39,7 @@
             border-radius:.5rem;
             & h3{
                 color:var(--clr-title);
-                font-size:clamp(1.2rem, 1.8vw, 1.5rem);
+                font-size:clamp(2rem, 1.8vw, 1.5rem);
                 font-weight:500;
             }
             & h4{
@@ -89,6 +89,8 @@
             }
         }
         @media (max-width:900px){
+            max-width:600px;
+            padding-inline:0;
             grid-template-columns:minmax(0, 1fr);
             align-items:stretch;
         }

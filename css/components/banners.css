@@ -3,11 +3,15 @@
         max-width:var(--max-width);
         width:100%;
         margin-inline:auto;
+        padding-inline:var(--spacing-md);
         display:grid;
-        grid-template-columns:60% 40%;
+        grid-template-columns:minmax(0, 1.5fr) minmax(0, 1fr);
         align-items:center;
         gap:1.5rem;
-        flex-wrap:wrap;
+        overflow-x:clip;
+        & > * {
+            min-width:0;
+        }
         & .banner__conten{
             display:grid;
             gap:1.5rem;
@@ -19,7 +23,7 @@
             }
             & h1{
                 color:var(--clr-title-alt);
-                font-size:3rem;
+                font-size:clamp(1.85rem, 3.5vw, 3rem);
                 font-weight:500;
                 line-height:1.12;
             }
@@ -28,19 +32,19 @@
             }
         }
         & .banner__aside{
-            padding:2rem;
+            padding:clamp(1.25rem, 2.5vw, 2rem);
             display:grid;
             gap:1.5rem;
             background:var(--background);
             border-radius:.5rem;
             & h3{
                 color:var(--clr-title);
-                font-size:1.5rem;
+                font-size:clamp(1.2rem, 1.8vw, 1.5rem);
                 font-weight:500;
             }
             & h4{
                 color:var(--clr-title-alt);
-                font-size:1.25rem;
+                font-size:clamp(1.05rem, 1.4vw, 1.25rem);
                 font-weight:500;
             }
             & .banner__aside__card{
@@ -52,13 +56,14 @@
                 border:1px solid var(--bdr-header);
                 &:nth-child(2){
                     & .banner__card__icon{
-                        background:var(--bd-alert-exit);
+                        background:var(--bg-alert-exit);
                         color:var(--clr-alert-exit);
                     }
                 }
                 &:nth-child(3){
                     & .banner__card__icon{
-                        background:pink;
+                        background:var(--bg-alert-grifc);
+                        color:var(--clr-alert-grifc);
                     }
                 }
                 & .banner__card__icon{
@@ -82,6 +87,10 @@
                     }
                 }
             }
+        }
+        @media (max-width:900px){
+            grid-template-columns:minmax(0, 1fr);
+            align-items:stretch;
         }
     }
 }

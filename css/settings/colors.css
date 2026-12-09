@@ -175,7 +175,9 @@
         --clr-header:var(--color-negro);
         --bdr-header:var(--color-gris-200);
         --clr-header-icon:var(--color-gris-300);
-        --clr-header-hover:var(--color-azul-500);
+        --clr-header-hover:var(--color-primario);
+        --bg-header-button:var(--color-primario);
+        --clr-header-button:var(--color-blanco);
 
         --bdr-main:var(--color-gris-300);
         --bg-main-celeste:var(--color-primario-claro-1);

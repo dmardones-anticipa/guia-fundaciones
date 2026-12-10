@@ -1,6 +1,6 @@
 @layer layouts{
     main{
-        margin-bottom:var(--spacing-xxl);
+        /* margin-bottom:var(--spacing-xxl); */
         display:grid;
         gap:var(--spacing-xl);
         align-items:start;

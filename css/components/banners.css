@@ -95,5 +95,30 @@
             align-items:stretch;
         }
     }
+    .bannerGeneral{
+        max-width:var(--max-width);
+        width:100%;
+        margin-inline:auto;
+        padding-inline:var(--spacing-md);
+        & .banner__conten{
+            display:grid;
+            gap:1.5rem;
+            & small{
+                color:var(--clr-title);
+                font-size:0.875rem;
+                letter-spacing:2.67px;
+                text-transform:uppercase;
+            }
+            & h1{
+                color:var(--clr-title-alt);
+                font-size:clamp(2rem, 3.5vw, 3rem);
+                font-weight:500;
+                line-height:1.12;
+            }
+            & p{
+                color:var(--clr-text);
+            }
+        }
+    }
 }
 

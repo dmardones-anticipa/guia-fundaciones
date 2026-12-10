@@ -118,11 +118,14 @@
             }
             &.left{
                 & .step{
-                    align-items:flex-start;
+                    & a{ 
+                        grid-template-columns:auto 1fr;
+                        align-items:flex-start; 
+                    }
                     &::before{ width:0; }
                     &::after{ width:100%; }
                     & .step__label{
-                        padding-inline-end:1rem;
+                        /* padding-inline-end:1rem; */
                         place-items:start;
                         text-align:start;
                     }
@@ -134,6 +137,8 @@
                     & .step{
                         &::after{
                             width:1px !important;
+                            height:100%;
+                            top:0;
                         }
                     }
                 }

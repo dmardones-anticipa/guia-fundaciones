@@ -1,2 +1,52 @@
 @layer components{
+    .breadcrumbs{
+        width:100%;
+        padding:var(--spacing-ls) 0px;
+        position:sticky;
+        top:0;
+        left:0;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        flex-flow:row wrap;
+        gap:var(--spacing-md);
+        background:transparent;
+        font-size:0.875rem;
+        & .breadcrumbs__links{
+            display:flex;
+            gap:var(--spacing-lg);
+            color:var(--clr-breascrums);
+            & .link{
+                position:relative;
+                &:hover p{
+                    color:var(--link-hover);
+                }
+                & p{
+                    font-weight:500;
+                    text-decoration:underline;
+                }
+                &::before{
+                    content:'keyboard_arrow_right';
+                    width:var(--spacing-lg);
+                    height:var(--spacing-lg);
+                    position:absolute;
+                    left:calc(100% + 0.25rem);
+                    font-family:'Material Symbols Outlined';
+                    text-decoration:none;
+                }
+                &:disabled{
+                    color:var(--clr-main);
+                    font-weight:700;
+                    cursor:auto;
+                    & p{
+                        color:var(--clr-breascrums-disabled);
+                        text-decoration:none;
+                    }
+                    &::before{
+                        display:none;
+                    }
+                }
+            }
+        }
+    }
 }

@@ -193,6 +193,9 @@
         --clr-step:var(--color-primario);
         --bdr-step:var(--color-primario-oscuro-3);
 
+        --clr-breascrums:var(--color-primario);
+        --clr-breascrums-disabled:var(--color-primario-oscuro-3);
+
         --bg-footer:var(--color-primario-oscuro-4);
         --clr-footer:var(--color-blanco);
     }

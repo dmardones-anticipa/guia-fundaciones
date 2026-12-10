@@ -119,18 +119,27 @@
             &.left{
                 & .step{
                     & a{ 
-                        grid-template-columns:auto 1fr;
                         align-items:flex-start; 
                     }
                     &::before{ width:0; }
                     &::after{ width:100%; }
                     & .step__label{
-                        /* padding-inline-end:1rem; */
                         place-items:start;
                         text-align:start;
                     }
                     &:last-child::after{
                         width:100%;
+                    }
+                }
+                @container steppers-container (max-width:768px){
+                    padding:1.5rem;
+                    & .step{
+                        & .step__label{
+                            padding-inline:.5rem;
+                            & h3{
+                                min-height:2.8125rem;
+                            }
+                        }
                     }
                 }
                 @container steppers-container (max-width:600px){
@@ -139,6 +148,9 @@
                             width:1px !important;
                             height:100%;
                             top:0;
+                        }
+                        & a{
+                            grid-template-columns:auto 1fr;
                         }
                     }
                 }

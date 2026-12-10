@@ -1,16 +1,15 @@
 @layer layouts{
     main{
-        /* margin-bottom:var(--spacing-xxl); */
         display:grid;
-        /* gap:var(--spacing-xl); */
         align-items:start;
         grid-auto-rows:max-content;
+        gap:clamp(1.5rem, 3.5vw, 3rem);
         background:var(--bg-main);
     }
     section{
         width:100%;
         margin-inline:auto;
-        padding-block:clamp(1.5rem, 3.5vw, 3rem);
+        /* padding-block:clamp(1.5rem, 3.5vw, 3rem); */
         &.celeste{
             background:var(--bg-main-celeste);
         }
@@ -21,7 +20,7 @@
         margin-inline:auto;
         padding-inline:var(--spacing-md);
         display:grid;
-        gap:var(--spacing-lg);
+        gap:clamp(1.5rem, 3.5vw, 3rem);
     }
     .rowS{
         width:100%;

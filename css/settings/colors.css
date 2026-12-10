@@ -179,6 +179,7 @@
         --bg-header-button:var(--color-primario);
         --clr-header-button:var(--color-blanco);
 
+        --bg-main:var(--color-blanco);
         --bdr-main:var(--color-gris-300);
         --bg-main-celeste:var(--color-primario-claro-1);
         --bdr-main:var(--color-gris-300);
@@ -195,6 +196,9 @@
 
         --clr-breascrums:var(--color-primario);
         --clr-breascrums-disabled:var(--color-primario-oscuro-3);
+
+        --bg-card-icon:var(--color-primario-claro-2);
+        --clr-card-icon:var(--color-primario-oscuro-1);
 
         --bg-footer:var(--color-primario-oscuro-4);
         --clr-footer:var(--color-blanco);

@@ -3,7 +3,8 @@
         max-width:var(--max-width);
         width:100%;
         margin-inline:auto;
-        padding-inline:var(--spacing-md);
+        padding-block:clamp(1.5rem, 3.5vw, 3rem);
+        /* padding-inline:var(--spacing-md); */
         display:grid;
         grid-template-columns:minmax(0, 1.5fr) minmax(0, 1fr);
         align-items:center;
@@ -99,6 +100,7 @@
         max-width:var(--max-width);
         width:100%;
         margin-inline:auto;
+        padding-block:clamp(1.5rem, 3.5vw, 3rem);
         & .banner__conten{
             display:grid;
             gap:1.5rem;

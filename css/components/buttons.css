@@ -2,15 +2,16 @@
     .btnLink{
         padding:1px;
         display:flex;
+        align-items:center;
         gap:0.5rem;
-        color:var(--clr-button-link);
-        font-size:var(--font-size);
-        font-weight:600;
+        color:var(--clr-title);
+        font-size:0.785rem;
+        font-weight:500;
         line-height:1;
         border-bottom:var(--border-small) var(--clr-button-link);
         cursor:pointer;
         &:hover, &.is-hover{
-            color:var(--clr-button-link-hover);
+            color:var(--clr-title-alt);
             border-color:var(--clr-button-link-hover);
         }
         &:active, &.is-active{

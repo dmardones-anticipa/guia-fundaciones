@@ -2,7 +2,7 @@
     main{
         /* margin-bottom:var(--spacing-xxl); */
         display:grid;
-        gap:var(--spacing-xl);
+        /* gap:var(--spacing-xl); */
         align-items:start;
         grid-auto-rows:max-content;
         background:var(--bg-main);
@@ -10,7 +10,7 @@
     section{
         width:100%;
         margin-inline:auto;
-        padding-block:3rem;
+        padding-block:clamp(1.5rem, 3.5vw, 3rem);
         &.celeste{
             background:var(--bg-main-celeste);
         }

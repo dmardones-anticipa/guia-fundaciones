@@ -20,11 +20,6 @@
             & .step{
                 counter-increment:step-counter;
                 position:relative;
-                display:flex;
-                flex-direction:column;
-                align-items:center;
-                gap:var(--spacing-md);
-                /* Contenedores horizontales */
                 &::before, 
                 &::after{
                     content:'';
@@ -39,7 +34,13 @@
 
                 &:first-child::before, 
                 &:last-child::after{
-                    display:none;
+                    width:0;
+                }
+                & a{
+                    display:grid;
+                    grid-template-rows:auto auto 1fr;
+                    align-items:stretch;
+                    gap:var(--spacing-md);
                 }
                 & .step__number{
                     flex-shrink:0;
@@ -74,6 +75,8 @@
                 & .step__label{
                     padding-inline:var(--spacing-xs);
                     display:grid;
+                    grid-template-rows:subgrid;
+                    grid-row:span 2;
                     place-items:center;
                     gap:.5rem;
                     text-align:center;
@@ -83,6 +86,7 @@
                         font-size:1.25rem;
                         font-weight:500;
                         border-bottom:1px solid var(--bdr-step);
+                        align-self:end;
                     }
                     & p{
                         color:var(--clr-text);
@@ -112,16 +116,28 @@
                     }
                 }
             }
-            /* =====================================================
-            Cambio a vertical cuando el contenedor supera los 600px
-            ===================================================== */
-            /* @container steppers-container (max-width:768px){
+            &.left{
                 & .step{
-                    & .step__number{
-                        font-size:var(--font-size-lg, 1rem);
+                    align-items:flex-start;
+                    &::before{ width:0; }
+                    &::after{ width:100%; }
+                    & .step__label{
+                        padding-inline-end:1rem;
+                        place-items:start;
+                        text-align:start;
+                    }
+                    &:last-child::after{
+                        width:100%;
                     }
                 }
-            } */
+                @container steppers-container (max-width:600px){
+                    & .step{
+                        &::after{
+                            width:1px !important;
+                        }
+                    }
+                }
+            }
             @container steppers-container (max-width:600px){
                 padding:1.5rem;
                 grid-auto-flow:row;

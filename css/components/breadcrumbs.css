@@ -17,12 +17,15 @@
             gap:var(--spacing-lg);
             color:var(--clr-breascrums);
             & .link{
+                width:fit-content;
                 position:relative;
                 &:hover p{
                     color:var(--link-hover);
                 }
                 & p{
                     font-weight:500;
+                    line-height:1.2;
+                    text-align:start;
                     text-decoration:underline;
                 }
                 &::before{

@@ -9,8 +9,8 @@
     section{
         width:100%;
         margin-inline:auto;
-        /* padding-block:clamp(1.5rem, 3.5vw, 3rem); */
         &.celeste{
+            padding-block:clamp(1.5rem, 3.5vw, 3rem);
             background:var(--bg-main-celeste);
         }
     }

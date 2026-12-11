@@ -185,7 +185,8 @@
         --bdr-main:var(--color-gris-300);
         --clr-title:var(--color-primario);
         --clr-title-alt:var(--color-primario-oscuro-3);
-        --clt-text:var(--color-gris-800);
+        --clr-text:var(--color-gris-800);
+        --clr-text-soft:var(--color-gris-500);
         --bg-alert-exit:var(--color-exito-claro-1);
         --clr-alert-exit:var(--color-exito-oscuro-3);
         --bg-alert-grifc:var(--color-morado-100);
@@ -200,6 +201,18 @@
         --bg-card-icon:var(--color-primario-claro-2);
         --clr-card-icon:var(--color-primario-oscuro-1);
         --bg-card-active:var(--color-primario-claro-1);
+
+        --bg-cardIcon-green:var(--color-exito-claro-1);
+        --clr-cardIcon-green:var(--color-exito-oscuro-3);
+        --bg-cardIcon-violet:var(--color-morado-100);
+        --clr-cardIcon-violet:var(--color-morado-500);
+
+        --bg-button:var(--color-primario);
+        --clr-button:var(--color-blanco);
+        --bg-button-hover:var(--color-primario-oscuro-2);
+
+        --bg-toogle:var(--color-gris-100);
+        --bg-toogle-activ:var(--color-exito-oscuro-1);
 
         --bg-footer:var(--color-primario-oscuro-4);
         --clr-footer:var(--color-blanco);

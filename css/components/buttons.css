@@ -1,4 +1,79 @@
 @layer components{
+    .btnBase{
+        width:fit-content;
+        padding:.75rem 1.25rem;
+        display:inline-flex;
+        justify-content:center;
+        align-items:center;
+        gap:var(--spacing-sm);
+        border:var(--border-small) transparent;
+        border-radius:var(--border-radius-small);
+        font-weight:600;
+        transition:var(--transition-fast);
+        &.primary{
+            background:var(--bg-button);
+            color:var(--clr-button);
+            &:hover, &.is-hover{
+                background:var(--bg-button-hover);
+            }
+            &.is-focus{
+                outline:var(--border-medium) var(--clr-focus);
+                border-color:var(--clr-focus);
+            }
+        }
+        &.secondary{
+            background:var(--clr-button);
+            color:var(--bg-button);
+            border-color:var(--bg-button);
+            &:hover{
+                color:var(--bg-button-hover);
+                border-color:var(--bg-button-hover);
+            }
+            &:hover, &.is-hover{
+                color:var(--bg-button-hover);
+                border-color:var(--bg-button-hover);
+            }
+            &.is-focus{
+                outline:var(--border-medium) var(--clr-focus);
+                border-color:var(--clr-focus);
+            }
+        }
+        &.tertiary{
+            background:var(--clr-button);
+            color:var(--bg-button);
+            text-decoration:underline;
+            border-color:transparent;
+            &:hover{
+                color:var(--bg-button-hover);
+                border-color:transparent;
+            }
+            &:hover, &.is-hover{
+                color:var(--bg-button-hover);
+                border-color:transparent;
+            }
+            &.is-focus{
+                outline:var(--border-medium) var(--clr-focus);
+                border-color:var(--clr-focus);
+            }
+            &:disabled{
+                background:transparent;
+                color:var(--bg-button-disabled);
+                border-color:transparent;
+            }
+        }
+        &:disabled{
+            background:var(--bg-button-disabled);
+            color:var(--clr-button-disabled);
+            border-color:var(--bdr-button-disabled);
+            cursor:default;
+            &:hover{
+                background:var(--bg-button-disabled);
+                color:var(--clr-button-disabled);
+                border-color:var(--bdr-button-disabled);
+                cursor:default;
+            }
+        }
+    }
     .btnLink{
         padding:1px;
         display:flex;

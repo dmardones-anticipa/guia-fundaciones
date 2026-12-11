@@ -15,4 +15,59 @@
     }
     ul, ol{
     }
+    .inputToogle{
+        &:has(label){
+            & label{
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+                gap:0.5rem;
+                cursor:pointer;
+            }
+        }
+        & p{
+            font-size:1rem;
+            font-weight:600;
+        }
+        &:has(.toogle){
+            & .toogle{
+                & input[type='checkbox'], & input[type='radio']{
+                    display:none;
+                }
+                &:has(input:checked){
+                    & span{
+                        background:var(--bg-toogle-activ);
+                        &::before{
+                            left:calc(50% - 2px);
+                            background:var(--bg-main);
+                        }
+                    }
+                }
+                & span{
+                    width:2.8125rem;
+                    height:1.625rem;
+                    display:block;
+                    position:relative;
+                    background:var(--bg-toogle);
+                    border:1px solid var(--clr-text-soft);
+                    border-radius:2rem;
+                    transition:background var(--transition-fast);
+                    cursor:pointer;
+                    &::before{
+                        content:'';
+                        width:1.3125rem;
+                        height:1.3125rem;
+                        position:absolute;
+                        top:50%;
+                        left:4%;
+                        transform:translateY(-50%);
+                        background:var(--clr-text-soft);
+                        border-radius:50%;
+                        transition:background var(--transition-fast), left var(--transition-fast);
+                    }
+                }
+
+            }
+        }
+    }
 }

@@ -1,2 +1,205 @@
 @layer components{
+    .input{
+        width:100%;
+        display:grid;
+        gap:var(--spacing-sm);
+        & > label{
+            display:block;
+            font-size:var(--font-size);
+            font-weight:600;
+            color:var(--clr-text);
+        }
+        & input{
+            width:100%;
+            padding:var(--spacing-sm) var(--spacing-md);
+            border:var(--border-small) var(--border);
+            background:var(--bg-main);
+            color:var(--clr-main);
+            font-size:var(--font-size);
+            transition:var(--transition-fast);
+            border-radius:var(--border-radius-small);
+            &:focus{
+                outline:var(--border-medium) var(--clr-focus);
+            }
+        }
+        &.files{
+            --size-box:2.3125rem;
+            & .label{
+                display:block;
+                font-size:var(--font-size);
+                font-weight:600;
+                color:var(--clr-main);
+            }
+            & .files__content{
+                height:var(--size-box);
+                display:flex;
+                align-items:center;
+                border:var(--border-small) var(--border);
+                gap:8px;
+                border-radius:var(--border-radius-small);
+                cursor:pointer;
+            }
+            & span{
+                max-width:10rem;
+                width:50%;
+                height:var(--size-box);
+                padding:var(--spacing-sm) var(--spacing-md);
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                position:relative;
+                background:var(--bg-button);
+                color:var(--clr-button);
+                border:none;
+                outline:none;
+                border-radius:var(--border-radius-small) 0 0 var(--border-radius-small);
+                overflow:hidden;
+                font-size:var(--font-size-sm);
+                font-weight:400;
+            }
+            & small{
+                user-select:none;
+                color:var(--clr-negro-light);
+                font-size:var(--font-size-sm);
+                font-weight:400;
+            }
+            &:hover{
+                & span{
+                    background:var(--bg-button-hover);
+                }
+            }
+            & input[type='file']{
+                display:none;
+            }
+        }
+        &.textarea{
+            flex:1;
+            & textarea{
+                width:100%;
+                padding:6px 8px;
+                color:var(--clr-main);
+                border:var(--border-small) var(--border);
+                border-radius:var(--border-radius-small);
+                font-size:var(--font-size);
+                resize:none;
+                &:focus, &:focus-visible{
+                    border-color:var(--clr-button);
+                    outline-color:var(--clr-button);
+                }
+                &::placeholder{
+                    font-size:var(--font-size);
+                }
+            }
+            &:has(textarea:required) label{
+                padding-left:.65rem;
+                position:relative;
+                &::after{
+                    content:'*';
+                    position:absolute;
+                    left:0%;
+                    color:var(--clr-naranjo);
+                    font-size:var(--font-size);
+                }
+            }
+            &.inputTipe{
+                & textarea{
+                    height:2.0625rem;
+                }
+            }
+            &.smallH{
+                & textarea{
+                    height:3rem;
+                }
+            }
+            &.mediumlH{
+                & textarea{
+                    height:6rem;
+                }
+            }
+            &.largelH{
+                & textarea{
+                    height:9rem;
+                }
+            }
+            &.extraLargelH{
+                & textarea{
+                    height:18rem;
+                }
+            }
+            &.requested{
+                & label{
+                    padding-left:.65rem;
+                    position:relative;
+                    &::after{
+                        content:'*';
+                        position:absolute;
+                        left:0%;
+                        color:var(--clr-button);
+                        font-size:1rem;
+                    }
+                }
+                &.error{
+                    & label{
+                        background:var(--clr-button);
+                        color:var(--clr-blanco);
+                    }
+                }
+            }
+            &.script{
+                & textarea{
+                    background:var(--clr-azulOscuro);
+                    color:var(--clr-azul-claro);
+                    &::placeholder{
+                        font-size:.8rem;
+                        color:var(--clr-azulClaro);
+                    }
+                }
+            }    
+        }
+    }
+    & .inputSelect{
+        display:grid;
+        gap:0.25rem;
+        &, &::picker(select){
+            appearance:base-select;
+        }
+        & label{
+            display:block;
+            font-size:var(--font-size);
+            font-weight:600;
+            color:var(--clr-text);
+        }
+        & select{
+            width:100%;
+            padding:0.5rem 1rem;
+            background:var(--bg-main);
+            color:var(--clr-text);
+            border:var(--border-small) var(--bdr-main);
+            border-radius:var(--border-radius-small);
+            font-size:var(--font-size);
+            transition:var(--transition-fast);
+            & option{
+                max-width:100%;
+                min-height:2rem;
+                padding:0.5rem 1rem;
+                display:flex;
+                align-items:center;
+                background:var(--bg-main);
+                cursor:pointer;
+                &:hover, &:focus{
+                    background:var(--link-hover);
+                }
+            }
+            &:checked{
+                background:var(--link-hover);
+            }
+            &::checkmark{
+                margin-inline-start:auto;
+                color:var(--clr-main);
+            }
+            &:focus{
+                outline:var(--border-medium) var(--clr-focus);
+            }
+        }
+    }
 }

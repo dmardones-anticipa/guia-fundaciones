@@ -199,6 +199,7 @@
 
         --bg-card-icon:var(--color-primario-claro-2);
         --clr-card-icon:var(--color-primario-oscuro-1);
+        --bg-card-active:var(--color-primario-claro-1);
 
         --bg-footer:var(--color-primario-oscuro-4);
         --clr-footer:var(--color-blanco);

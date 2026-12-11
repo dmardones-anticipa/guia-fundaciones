@@ -36,5 +36,8 @@
                 font-size:0.875rem;
             }
         }
+        &.active{
+            background:var(--bg-card-active);
+        }
     }
 }

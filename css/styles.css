@@ -2,6 +2,9 @@
 
 /* Configuración y variables de tema */
 @import "./settings/colors.css";
+@import "./settings/light-theme.css";
+@import "./settings/dark-theme.css";
+@import "./settings/contrast-theme.css";
 @import "./settings/variables.css";
 
 /* Reset del navegador */
@@ -27,6 +30,7 @@
 @import "./components/banners.css";
 @import "./components/steppers.css";
 @import "./components/alerts.css";
+@import "./components/tabs.css";
 
 @import "./utilities/helpers.css";
 

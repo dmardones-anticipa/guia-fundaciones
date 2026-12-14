@@ -1,0 +1,71 @@
+@layer setting{
+    :root[data-theme='dark']{
+        color-scheme:dark;
+
+        --color:var(--color-negro);
+        --color-alter:var(--color-gris-600);
+        --background:var(--color-blanco);
+
+        --bg-header:var(--color-blanco);
+        --clr-header:var(--color-negro);
+        --bdr-header:var(--color-gris-200);
+        --clr-header-icon:var(--color-gris-300);
+        --clr-header-hover:var(--color-primario);
+        --bg-header-button:var(--color-primario);
+        --clr-header-button:var(--color-blanco);
+
+        --bg-main:var(--color-blanco);
+        --bdr-main:var(--color-gris-300);
+        --bg-main-celeste:var(--color-primario-claro-1);
+        --bdr-main:var(--color-gris-300);
+        --clr-title:var(--color-primario);
+        --clr-title-alt:var(--color-primario-oscuro-3);
+        --clr-text:var(--color-gris-800);
+        --clr-text-soft:var(--color-gris-500);
+
+        --bg-alert-exit:var(--color-exito-claro-1);
+        --clr-alert-exit:var(--color-exito-oscuro-3);
+        --bg-alert-grifc:var(--color-morado-100);
+        --clr-alert-grifc:var(--color-morado-500);
+
+        --bg-alert-error:var(--color-error-claro-1);
+        --clr-alert-error:var(--color-error-oscuro-3);
+        
+        --bg-alert-warning:var(--color-advertencia-claro-1);
+        --clr-alert-warning:var(--color-advertencia-oscuro-3);
+
+        --bg-alert-success:var(--color-exito-claro-1);
+        --clr-alert-success:var(--color-exito-oscuro-3);
+
+        --bg-alert-passive:var(--color-gris-600);
+        --clr-alert-passive:var(--color-gris-200);
+        --bg-alert-neutral:var(--color-gris-50);
+        --clr-alert-neutral:var(--color-gris-700);
+
+        --bg-step:var(--color-blanco);
+        --clr-step:var(--color-primario);
+        --bdr-step:var(--color-primario-oscuro-3);
+
+        --clr-breascrums:var(--color-primario);
+        --clr-breascrums-disabled:var(--color-primario-oscuro-3);
+
+        --bg-card-icon:var(--color-primario-claro-2);
+        --clr-card-icon:var(--color-primario-oscuro-1);
+        --bg-card-active:var(--color-primario-claro-1);
+
+        --bg-cardIcon-green:var(--color-exito-claro-1);
+        --clr-cardIcon-green:var(--color-exito-oscuro-3);
+        --bg-cardIcon-violet:var(--color-morado-100);
+        --clr-cardIcon-violet:var(--color-morado-500);
+
+        --bg-button:var(--color-primario);
+        --clr-button:var(--color-blanco);
+        --bg-button-hover:var(--color-primario-oscuro-2);
+
+        --bg-toogle:var(--color-gris-100);
+        --bg-toogle-activ:var(--color-exito-oscuro-1);
+
+        --bg-footer:var(--color-primario-oscuro-4);
+        --clr-footer:var(--color-blanco);
+    }
+}

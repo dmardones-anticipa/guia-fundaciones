@@ -26,6 +26,7 @@
 @import "./components/forms.css";
 @import "./components/banners.css";
 @import "./components/steppers.css";
+@import "./components/alerts.css";
 
 @import "./utilities/helpers.css";
 

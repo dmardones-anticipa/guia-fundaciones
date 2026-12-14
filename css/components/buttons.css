@@ -80,10 +80,10 @@
         align-items:center;
         gap:0.5rem;
         color:var(--clr-title);
-        font-size:0.785rem;
+        font-size:0.875rem;
         font-weight:500;
         line-height:1;
-        border-bottom:var(--border-small) var(--clr-button-link);
+        /* border-bottom:var(--border-small) var(--clr-button-link); */
         cursor:pointer;
         &:hover, &.is-hover{
             color:var(--clr-title-alt);

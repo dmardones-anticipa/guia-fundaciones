@@ -75,4 +75,44 @@
             color:var(--clr-cardIcon-violet);
         }
     }
+    .cardPopup{
+        --sizeIcon:1.75rem;
+        width:100%;
+        padding:1rem 1.25rem;
+        display:grid;
+        grid-template-columns:1fr auto;
+        gap:0.5rem;
+        border:1px solid var(--bdr-main);
+        border-radius:0.5rem;
+        & .cardPopup__label{
+            & .cardPopup__label__content{
+                text-align:start;
+                & h4{
+                    color:var(--clr-title);
+                    font-size:1.125rem;
+                    font-weight:500;
+                }
+                & .timecontent{
+                    width:fit-content;
+                    display:flex;
+                    justify-content:flex-start;
+                    align-items:center;
+                    gap:0.5rem;
+                    color:var(--clr-navbar);
+                    font-size:0.875rem;
+                    & span{
+                        width:1rem;
+                        height:1rem;
+                        font-size:1rem !important;
+                    }
+                    & p{ color:var(--clr-navbar) !important; }
+                }
+            }
+        }
+        & .cardPopup__content{
+            width:var(--sizeIcon);
+            height:var(--sizeIcon);
+            background:pink;
+        }
+    }
 }

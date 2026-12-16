@@ -1,0 +1,63 @@
+@layer components{
+    .tabsWrapper{
+        width:100%;
+        min-width:0;
+        container-name:tabs-container;
+        container-type:inline-size;
+        & .tabs{
+            width:100%;
+            display:flex;
+            justify-content:flex-start;
+            align-items:center;
+            & .tabs__tab{
+                padding:var(--spacing-ls) var(--spacing-lg);
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                color:var(--clr-tab);
+                border-bottom:var(--border-small) var(--bdr-tab);
+                cursor:pointer;
+                & input{
+                    display:none;
+                }
+                &:has(input:checked){
+                    color:var(--activ-tab);
+                    box-shadow:inset 0px -4px 0px var(--activ-tab);
+                }
+                &:has(input:disabled){
+                    color:var(--disabled-tab);
+                    cursor:default;
+                }
+            }
+            /* =====================================================
+            Cambio a Vertical cuando el contenedor es <= 600px
+            ===================================================== */
+            @container tabs-container (max-width:600px){
+                flex-direction:column;
+                align-items:stretch;
+                & .tabs__tab{
+                    justify-content:flex-start;
+                    border-bottom:none;
+                    border-right:var(--border-small) var(--bdr-tab);
+                    &:has(input:checked){
+                        box-shadow:inset -4px 0 0 var(--activ-tab);
+                    }
+                }
+            }
+        }
+        & .tabs__panel{
+            display:none;
+            animation:tabFadeIn var(--transitio-fast);
+            & h3{
+                margin:0 0 var(--spacing-xs) 0;
+                font-size:var(--font-size-md);
+                font-weight:600;
+            }
+            & p{
+                margin:0;
+                font-size:var(--font-size);
+                line-height:1.5;
+            }
+        }
+    }
+}

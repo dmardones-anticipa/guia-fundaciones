@@ -162,6 +162,7 @@
                             width:1px !important;
                             height:100%;
                             top:0;
+                            left:calc((var(--step-size) - var(--line-thickness)) / 2);
                         }
                         & a, & > div{
                             grid-template-columns:auto 1fr;

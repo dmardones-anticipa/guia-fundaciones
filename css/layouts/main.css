@@ -95,6 +95,8 @@
         gap:1.5rem;
         & .menu__aside{
             min-width:0;
+            display:grid;
+            gap:1rem;
         }
         & .menu__content{
             min-width:0;

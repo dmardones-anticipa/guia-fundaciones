@@ -163,7 +163,7 @@
                             height:100%;
                             top:0;
                         }
-                        & a{
+                        & a, & > div{
                             grid-template-columns:auto 1fr;
                         }
                     }

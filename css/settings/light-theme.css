@@ -30,13 +30,10 @@
 
         --bg-alert-error:var(--color-error-claro-1);
         --clr-alert-error:var(--color-error-oscuro-3);
-        
         --bg-alert-warning:var(--color-advertencia-claro-1);
         --clr-alert-warning:var(--color-advertencia-oscuro-3);
-
         --bg-alert-success:var(--color-exito-claro-1);
         --clr-alert-success:var(--color-exito-oscuro-3);
-
         --bg-alert-passive:var(--color-gris-600);
         --clr-alert-passive:var(--color-gris-200);
         --bg-alert-neutral:var(--color-gris-50);
@@ -45,6 +42,11 @@
         --bg-step:var(--color-blanco);
         --clr-step:var(--color-primario);
         --bdr-step:var(--color-primario-oscuro-3);
+
+        --clr-navbar:var(--color-gris-600);
+        --bdr-navbar:var(--color-gris-200);
+        --bg-navbar-hover:var(--color-primario-claro-1);
+        --clr-navbar-active:var(--color-primario);
 
         --clr-breascrums:var(--color-primario);
         --clr-breascrums-disabled:var(--color-primario-oscuro-3);

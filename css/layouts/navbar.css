@@ -1,2 +1,24 @@
 @layer layouts{
+    .menu_nav{
+        & .nav_list{
+            list-style:none;
+            & .nav_button{
+                width:100%;
+                padding:0.5rem 1rem;
+                border-left:3px solid var(--bdr-navbar);
+                color:var(--clr-navbar);
+                text-align:start;
+                font-weight:400;
+                transition:background .2s ease-in-out;
+                &:hover{
+                    background:var(--bg-navbar-hover);
+                }
+                &.activ{
+                    color:var(--clr-navbar-active);
+                    font-weight:500;
+                    border-color:var(--clr-navbar-active);
+                }
+            }
+        }
+    }   
 }

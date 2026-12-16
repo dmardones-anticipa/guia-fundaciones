@@ -89,4 +89,15 @@
             }
         }
     }
+    .menuSection{
+        display:grid;
+        grid-template-columns:minmax(0, 18.375rem) minmax(0, 1fr);
+        gap:1.5rem;
+        & .menu__aside{
+            min-width:0;
+        }
+        & .menu__content{
+            min-width:0;
+        }
+    }
 }

@@ -8,14 +8,14 @@
             --line-thickness:1px;
 
             counter-reset:step-counter;
-            padding:2rem;
+            padding-block:2rem;
             position:relative;
             display:grid;
             grid-auto-flow:column;
             grid-auto-columns:minmax(0, 1fr);
             align-items:start;
             list-style:none;
-            border:1px solid var(--bdr-main);
+            /* border:1px solid var(--bdr-main); */
             border-radius:0.5rem;
             & .step{
                 counter-increment:step-counter;
@@ -36,7 +36,7 @@
                 &:last-child::after{
                     width:0;
                 }
-                & a{
+                & a, & > div{
                     display:grid;
                     grid-template-rows:auto auto 1fr;
                     align-items:stretch;
@@ -154,6 +154,19 @@
                         }
                     }
                 }
+            }
+            &.vertical{
+                padding:1.5rem;
+                & .step{
+                        &::after{
+                            width:1px !important;
+                            height:100%;
+                            top:0;
+                        }
+                        & a{
+                            grid-template-columns:auto 1fr;
+                        }
+                    }
             }
             @container steppers-container (max-width:600px){
                 padding:1.5rem;

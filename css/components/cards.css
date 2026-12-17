@@ -54,6 +54,9 @@
         &.white{
             background:var(--bg-main);
         }
+        &[hidden]{
+            display:none;
+        }
     }
     .cardIcon{
         width:3rem;

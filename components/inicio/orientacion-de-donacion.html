@@ -7,7 +7,7 @@
             <label>
                 <p>Quiero donar</p>
                 <div class="toogle">
-                    <input type="radio" name="toogle" checked>
+                    <input type="radio" name="toogle" id="donante" checked>
                     <span></span>
                 </div>
             </label>
@@ -16,13 +16,13 @@
             <label>
                 <p>Quiero recibir donaciones</p>
                 <div class="toogle">
-                    <input type="radio" name="toogle">
+                    <input type="radio" name="toogle" id="donatario">
                     <span></span>
                 </div>
             </label>
         </div>
     </div>
-    <div class="cardBlock white">
+    <div class="cardBlock white" id="view_donante">
         <div class="rowS start midle">
             <div class="cardIcon violet">
                 <span class="material-symbols-outlined">volunteer_activism</span>
@@ -61,7 +61,7 @@
             </button>
         </div>
     </div>
-    <div class="cardBlock white">
+    <div class="cardBlock white" id="view_donatario">
         <div class="rowS start midle">
             <div class="cardIcon green">
                 <span class="material-symbols-outlined">supervisor_account</span>
@@ -95,3 +95,25 @@
         </div>
     </div>
 </div>
+<script>
+    (()=>{
+        const root=document.currentScript?.previousElementSibling;
+        if(!root) return;
+        const donante=root.querySelector('#donante');
+        const donatario=root.querySelector('#donatario');
+        const viewDonante=root.querySelector('#view_donante');
+        const viewDonatario=root.querySelector('#view_donatario');
+        
+        if(!donante || !donatario || !viewDonante || !viewDonatario) return;
+
+        const syncView=()=>{
+            const isDonante=donante.checked;
+            viewDonante.hidden=!isDonante;
+            viewDonatario.hidden=isDonante;
+        };
+        donante.addEventListener("change", syncView);
+        donatario.addEventListener("change", syncView);
+
+        syncView();
+    })();
+</script>

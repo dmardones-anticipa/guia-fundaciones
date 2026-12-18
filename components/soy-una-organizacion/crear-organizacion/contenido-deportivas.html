@@ -1,60 +1,109 @@
-<div class="menuSection">
+<div class="menuSection" data-menu-section>
     <aside class="menu__aside" aria-label="Menú de secciones">
         <div class="title">
-            <h3>Organizaciones deportivas</h3>
+            <h3 data-aside-title>Organizaciones deportivas</h3>
         </div>
-        <nav class="menu_nav">
-            <ul class="nav_list">
-                <li>
-                    <button class="nav_button activ">Qué es una Fundación</button>
-                </li>
-                <li>
-                    <button class="nav_button">Paso a paso</button>
-                </li>
-                <li>
-                    <button class="nav_button">Estatutos</button>
-                </li>
-                <li>
-                    <button class="nav_button">Guías y recursos</button>
-                </li>
-                <li>
-                    <button class="nav_button">Preguntas frecuentes</button>
-                </li>
-                <li>
-                    <button class="nav_button">Gobernanza</button>
-                </li>
-            </ul>
+        <nav class="menu__nav">
+            <ul class="nav__list"></ul>
         </nav>
     </aside>
     <div class="menu__content">
-        <article>
+        <article data-menu-article>
             <div class="title">
-                <h2>Organizaciones deportivas</h2>
+                <h2 data-content-title></h2>
             </div>
-            <div class="steppersWrapper">
-                <ul class="steppers vertical">
-                    <li class="step">
-                        <div>
-                            <div class="step__number"></div>
-                            <div class="step__label">
-                                <div class="cardPopup">
-                                    <label class="cardPopup__label">
-                                        <div class="cardPopup__label__content">
-                                            <h4>Firma el acta constitutiva</h4>
-                                            <div class="timecontent">
-                                                <span class="material-symbols-outlined">schedule</span>
-                                                <p>Inicio del proceso</p>
-                                            </div>
-                                        </div>
-                                        <span class="cardPopup__label__icon"></span>
-                                    </label>
-                                    <div class="cardPopup__content"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-            </div>
+            <div data-menu-body></div>
         </article>
     </div>
 </div>
+
+<script>
+    (()=>{
+        const root=document.currentScript?.previousElementSibling;
+        if(!root) return;
+        const navList=root.querySelector('.nav__list');
+        const contentTitle=root.querySelector('[data-content-title]');
+        const contentBody=root.querySelector('[data-menu-body]');
+        if(!navList || !contentTitle || !contentBody) return;
+
+        const secciones=[
+            { id:"que-es", nombre:"Qué es una Fundación", pasos:[
+                {
+                    titulo:"Descripción"
+                }
+            ] },
+            { id:"paso-a-paso", nombre:"Paso a paso", pasos:[] },
+            { id:"estatutos", nombre:"Estatutos", pasos:[] },
+            { id:"guias", nombre:"Guías y recursos", pasos:[] },
+            { id:"faq", nombre:"Preguntas frecuentes", pasos:[] },
+            { id:"gobernanza", nombre:"Gobernanza", pasos:[] }
+        ]
+        const renderSteppers=(pasos=[])=>{
+            if(!pasos.length){
+                return '<p>Contenido en preparación</p>';
+            }
+            const items=pasos.map((paso)=>`
+                <li class="step">
+                    <div>
+                        <div class="step__number"></div>
+                        <div class="step__label">
+                            <div class="cardPopup">
+                                <label class="cardPopup__label">
+                                    <div class="cardPopup__label__content">
+                                        <h4>${paso.titulo ?? ""}</h4>
+                                        <div class="timecontent">
+                                            <span class="material-symbols-outlined">${paso.icono ?? "schedule"}</span>
+                                            <p>${paso.tiempo ?? ""}</p>
+                                        </div>
+                                    </div>
+                                    <span class="cardPopup__label__icon"></span>
+                                </label>
+                                <div class="cardPopup__content">${paso.detalle ?? ""}</div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            `).join("");
+            return `
+                <div class="steppersWrapper">
+                    <ul class="steppers vertical">${items}</ul>
+                </div>
+            `;
+        };
+        const selectSection=(index)=>{
+            const item=secciones[index];
+            if(!item) return;
+            navList.querySelectorAll('.nav__button').forEach((btn, i)=>{
+                const active=i === index;
+                btn.classList.toggle("activ", active);
+                btn.setAttribute("aria-current", active ? "page" : "false");
+            });
+            contentTitle.textContent=item.titulo ?? item.nombre;
+            contentBody.innerHTML=renderSteppers(item.pasos);
+
+            if(typeof window.loadComponents==="function"){
+                window.loadComponents(contentBody);
+            }
+        };
+
+        const fragment=document.createDocumentFragment();
+        secciones.forEach((sec, index)=>{
+            const li=document.createElement("li");
+            const btn=document.createElement("button");
+            btn.type="button";
+            btn.className="nav__button";
+            btn.dataset.index=String(index);
+            btn.textContent=sec.nombre;
+            li.appendChild(btn);
+            fragment.appendChild(li);
+        })
+        navList.appendChild(fragment);
+
+        navList.addEventListener("click", (event)=>{
+            const btn=event.target.closest(".nav__button");
+            if(!btn) return;
+            selectSection(Number(btn.dataset.index));
+        });
+        selectSection(0);
+    })();
+</script>

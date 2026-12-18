@@ -97,6 +97,10 @@
             min-width:0;
             display:grid;
             gap:1rem;
+            & .title h3{
+                font-size:1.25rem;
+                color:var(--clr-title-dark);
+            }
         }
         & .menu__content{
             min-width:0;

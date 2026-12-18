@@ -1,8 +1,8 @@
 @layer layouts{
-    .menu_nav{
-        & .nav_list{
+    .menu__nav{
+        & .nav__list{
             list-style:none;
-            & .nav_button{
+            & .nav__button{
                 width:100%;
                 padding:0.5rem 1rem;
                 border-left:3px solid var(--bdr-navbar);

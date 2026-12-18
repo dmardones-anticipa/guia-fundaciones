@@ -20,6 +20,7 @@
         --bdr-main:var(--color-gris-300);
         --clr-title:var(--color-primario);
         --clr-title-alt:var(--color-primario-oscuro-3);
+        --clr-title-dark:var(--color-primario-oscuro-2);
         --clr-text:var(--color-gris-800);
         --clr-text-soft:var(--color-gris-500);
 

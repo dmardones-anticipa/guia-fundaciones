@@ -101,5 +101,8 @@
         & .menu__content{
             min-width:0;
         }
+        &[hidden]{
+            display:none;
+        }
     }
 }

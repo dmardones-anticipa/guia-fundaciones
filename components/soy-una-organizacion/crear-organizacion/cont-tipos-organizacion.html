@@ -1,0 +1,88 @@
+<div class="rowS" data-org-tabs>
+    <label class="cardBase line">
+        <input type="radio" name="tipos" id="org_fundaciones" checked>
+        <div class="card__icon">
+            <span class="material-symbols-outlined">volunteer_activism</span>
+        </div>
+        <div class="card__contnet">
+            <h4>Organizaciones sin fines de lucro: Fundaciones</h4>
+            <p>Fundación y Coorporación o asociación.</p>
+            <a class="btnLink">
+                <p>Ir a paso a paso</p>
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </label>
+    <label class="cardBase line">
+        <input type="radio" name="tipos" id="org_comunitarias">
+        <div class="card__icon">
+            <span class="material-symbols-outlined">group</span>
+        </div>
+        <div class="card__contnet">
+            <h4>Organización comunitaria</h4>
+            <p>Junta de vecinos, Organización comunitaria funcional y Unión comunal.</p>
+            <a class="btnLink">
+                <p>Ir a paso a paso</p>
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </label>
+    <label class="cardBase line">
+        <input type="radio" name="tipos" id="org_deportivas">
+        <div class="card__icon">
+            <span class="material-symbols-outlined">other_houses</span>
+        </div>
+        <div class="card__contnet">
+            <h4>Organizaciones deportivas</h4>
+            <p>Club deportivo, Liga deportiva, Asociación deportiva local y regional, Consejo local de deportes, Federación y Confederación.</p>
+            <a class="btnLink">
+                <p>Ir a paso a paso</p>
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </label>
+</div>
+<div id="view_fundaciones" data-component="./components/soy-una-organizacion/crear-organizacion/contenido-fundaciones.html"></div>
+<div id="view_comunitarias" data-component="./components/soy-una-organizacion/crear-organizacion/contenido-comunitarias.html"></div>
+<div id="view_deportivas" data-component="./components/soy-una-organizacion/crear-organizacion/contenido-deportivas.html"></div>
+
+<script>
+    (()=>{
+        const root=document.currentScript?.closest('[data-org-tabs]') ?? document.currentScript?.parentElement;
+        if(!root) return;
+        const fundaciones=root.querySelector('#org_fundaciones');
+        const comunitarias=root.querySelector('#org_comunitarias');
+        const deportivas=root.querySelector('#org_deportivas');
+
+        const viewFundaciones=root.querySelector('#view_fundaciones');
+        const viewComunitarias=root.querySelector('#view_comunitarias');
+        const viewDeportivas=root.querySelector('#view_deportivas');
+        
+        if(
+            !fundaciones || 
+            !comunitarias || 
+            !deportivas || 
+            !viewFundaciones || 
+            !viewComunitarias || 
+            !viewDeportivas
+        ) return;
+
+        const syncView=()=>{
+            const views=[
+                [fundaciones, viewFundaciones],
+                [comunitarias, viewComunitarias],
+                [deportivas, viewDeportivas],
+            ];
+            const hasChecked=views.some(([radio]) => radio.checked);
+            views.forEach(([radio, view])=>{
+                const isActive=radio.checked || (!hasChecked && index === 0);
+                view.hidden=!isActive;
+            });
+        };
+        fundaciones.addEventListener("change", syncView);
+        comunitarias.addEventListener("change", syncView);
+        deportivas.addEventListener("change", syncView);
+
+        syncView();
+    })();
+</script>

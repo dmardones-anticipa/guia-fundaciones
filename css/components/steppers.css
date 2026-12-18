@@ -160,16 +160,19 @@
             &.vertical{
                 padding:1.5rem;
                 & .step{
-                        &::after{
-                            width:1px !important;
-                            height:100%;
-                            top:0;
-                            left:calc((var(--step-size) - var(--line-thickness)) / 2);
-                        }
-                        & a, & > div{
-                            grid-template-columns:auto 1fr;
-                        }
+                    &::before{
+                        width:0;
                     }
+                    &::after{
+                        width:1px !important;
+                        height:100%;
+                        top:0;
+                        left:calc((var(--step-size) - var(--line-thickness)) / 2);
+                    }
+                    & a, & > div{
+                        grid-template-columns:auto 1fr;
+                    }
+                }
             }
             @container steppers-container (max-width:600px){
                 padding:1.5rem;

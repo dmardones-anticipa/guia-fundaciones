@@ -1,4 +1,9 @@
 @layer components{
+    .cardBody{
+        width:100%;
+        display:grid;
+        gap:clamp(1.5rem, 3.5vw, 3rem);
+    }
     .cardBase{
         width:100%;
         padding:1rem;
@@ -9,6 +14,12 @@
         color:var(--clt-text);
         border:var(--border-small) transparent;
         border-radius:var(--border-radius-medium);
+        &:has(input[type="radio"]){
+            cursor:pointer;
+            & input{
+                display:none;
+            }
+        }
         & .card__icon{
             width:3rem;
             height:3rem;
@@ -39,7 +50,8 @@
         &.line{
             border-color:var(--bdr-main);
         }
-        &.active{
+        &.active, 
+        &:has(input[type="radio"]:checked){
             background:var(--bg-card-active);
         }
         &.white{

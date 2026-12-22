@@ -61,6 +61,10 @@
         --bg-cardIcon-violet:var(--color-morado-100);
         --clr-cardIcon-violet:var(--color-morado-500);
 
+        --bg-thead:var(--color-primario);
+        --clr-thead:var(--color-blanco);
+        --bdr-tr:var(--color-gris-200);
+
         --bg-button:var(--color-primario);
         --clr-button:var(--color-blanco);
         --bg-button-hover:var(--color-primario-oscuro-2);

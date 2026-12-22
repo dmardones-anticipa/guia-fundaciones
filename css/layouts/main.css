@@ -89,6 +89,10 @@
             }
         }
     }
+    .menuSectionWrapper{
+        container-name:section-container;
+        container-type:inline-size;
+    }
     .menuSection{
         display:grid;
         grid-template-columns:minmax(0, 18.375rem) minmax(0, 1fr);
@@ -108,6 +112,9 @@
         }
         &[hidden]{
             display:none;
+        }
+        @container section-container (max-width:560px){
+            grid-template-columns:1fr;
         }
     }
 }

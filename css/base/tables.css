@@ -1,2 +1,244 @@
 @layer base{
+    .tableBase{
+        width:100%;
+        margin-bottom:var(--spacing-lg);
+        display:grid;
+        grid-template-columns:minmax(0, 1rf);
+        gap:var(--spacing-lg);
+        overflow:hidden;
+        container-name:table-container;
+        container-type:inline-size;
+        & .tablecontent{
+            width:100%;
+            border:1px solid var(--bg-thead);
+            border-radius:0.5rem;
+            overflow-x:auto;
+        }
+        & table{
+            width:100%;
+            white-space:nowrap;
+            overflow:hidden;
+            & th, & td{
+                text-align:start;
+                vertical-align:middle;
+            }
+            & thead{
+                background:var(--bg-thead);
+                color:var(--clr-thead);
+                & th{
+                    padding:var(--spacing-md) var(--spacing-lg);
+                    & .thContent{
+                        width:100%;
+                        display:inline-flex;
+                        align-items:center;
+                        gap:var(--spacing-sm);
+                        &:has(label){
+                            justify-content:center;
+                        }
+                    }
+                }
+            }
+            & tbody tr{
+                border-bottom:1px solid var(--bdr-tr);
+                &:last-child{
+                    border-bottom:none;
+                }
+            }
+            & tbody td{
+                padding:1rem 1.5rem;
+                border-bottom:var(--border-small) var(--border);
+                white-space:normal;
+                overflow-wrap:break-word;
+                & .tdContent{
+                    width:100%;
+                    display:inline-flex;
+                    justify-content:flex-start;
+                    align-items:center;
+                    gap:var(--spacing-ls);
+                    &:has(label){
+                        justify-content:center;
+                    }
+                }
+            }
+            & .btnTable{
+                max-width:100%;
+                min-width:2.5rem;
+                height:2.5rem;
+                padding:var(--spacing-sm);
+                color:var(--btn-table);
+                white-space:nowrap;
+                &:has(small){
+                    height:1.8125rem;
+                    padding:var(--spacing-xs) var(--spacing-sm);
+                    display:inline-flex;
+                    align-items:center;
+                    gap:var(--spacing-sm);
+                    background:var(--bg-btn-table);
+                    color:var(--clr-table);
+                    border-radius:2rem;
+                    & small{
+                        font-weight:600;
+                        line-height:1.1;
+                    }
+                    & span{
+                        scale:0.6;
+                    }
+                }
+                &:disabled{
+                    opacity:0.4;
+                    cursor:default;
+                }
+            }
+            & .inputTab{
+                cursor:pointer;
+                & input, & span.active{
+                    display:none !important;
+                }
+                &:has(input:checked){
+                    & span.normal{
+                        display:none !important;
+                    }
+                    & span.active{
+                        display:inline-block !important;
+                    }
+                }
+                &:has(input:disabled){
+                    opacity:0.4;
+                    cursor:default;
+                }
+            }
+        }
+        /* =========================================
+        Variantes de estilo 
+        ========================================= */
+        &.light table{
+            & thead{
+                background:transparent;
+                color:var(--clr-main);
+                border-bottom:var(--border-small) var(--clr-main);
+            }
+            & tbody{
+                & tr:nth-child(even){
+                    background:var(--bg-alt-table) !important;
+                }
+                & td{
+                    border-bottom:none;
+                }
+            }
+        }
+        /* =========================================
+        Variantes Responsive (Unificadas)
+        ========================================= */
+        &:is(.resColumn, .resRows){
+            @container table-container (max-width:768px){
+                & table, & tbody, & tr, & td{
+                    display:block;
+                }
+                & thead{
+                    display:none;
+                }
+                & td{
+                    white-space:normal;
+                    border-bottom:1px solid var(--bdr-tr);
+                }
+            }
+        }
+        &.resColumn{
+            @container table-container (max-width:768px){
+                & td{
+                    width:100%;
+                    height:max-content;
+                    padding-inline:40% var(--spacing-md);
+                    position:relative;
+                    &::before{
+                        content:attr(data-label);
+                        width:38%;
+                        height:100%;
+                        padding:var(--spacing-sm) var(--spacing-md);
+                        position:absolute;
+                        inset:0 auto 0 0;
+                        background:var(--bg-table);
+                        color:var(--clr-table);
+                        font-weight:600;
+                    }
+                }
+            }
+        }
+        &.resRows{
+            @container table-container (max-width:768px){
+                & td:first-child{
+                    background:var(--bg-thead);
+                    color:var(--clr-thead);
+                }
+            }
+        }
+        /* =========================================
+        Paginación (Bloque único)
+        ========================================= */
+        & .pagination{
+            width:100%;
+            display:flex;
+            justify-content:flex-end;
+            align-items:center;
+            gap:var(--spacing-sm);
+            & .pagination__data{
+                display:flex;
+                justify-content:flex-end;
+                align-items:center;
+                gap:var(--spacing-sm);
+            }
+            & select{
+                padding:var(--spacing-sm) var(--spacing-ls);
+                background:var(--bg-main);
+            }
+            & .pagination__content{
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                gap:var(--spacing-sm);
+                & button{
+                    width:var(--spacing-lg);
+                    height:var(--spacing-lg);
+                    position:relative;
+                    display:flex;
+                    justify-content:center;
+                    align-items:center;
+                    background:var(--bg-pagination);
+                    color:var(--clr-main);
+                    border-radius:var(--border-radius-small);
+                    &:disabled{
+                        color:var(--clr-table);
+                    }
+                }
+                & .number{
+                    background:transparent;
+                    color:var(--clr-main);
+                    &::before{
+                        content:'';
+                        width:100%;
+                        height:1px;
+                        position:absolute;
+                        bottom:0;
+                        background:var(--bg-table);
+                    }
+                    &.active{
+                        background:var(--bg-table);
+                        color:var(--clr-table);
+                        &::before{
+                            display:none;
+                        }
+                    }
+                }
+            }
+        }
+        @container table-container (max-width:600px){
+            & .pagination{
+                flex-direction:column;
+                align-items:stretch;
+            }
+            & .pagination__data{
+                justify-content:space-between !important;
+            }
+        }
+    }
 }

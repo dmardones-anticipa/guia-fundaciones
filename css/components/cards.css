@@ -130,4 +130,12 @@
             background:pink;
         }
     }
+    .cardContent{
+        display:grid;
+        gap:clamp(1rem, 2vw, 1.5rem);
+    }
+    .cardList{
+        padding-inline-start:2rem;
+        & li{}
+    }
 }

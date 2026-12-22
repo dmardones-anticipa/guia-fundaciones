@@ -95,11 +95,15 @@
         width:100%;
         padding:1rem 1.25rem;
         display:grid;
-        grid-template-columns:1fr auto;
+        grid-template-rows:1fr auto;
         gap:0.5rem;
         border:1px solid var(--bdr-main);
         border-radius:0.5rem;
         & .cardPopup__label{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            cursor:pointer;
             & .cardPopup__label__content{
                 text-align:start;
                 & h4{
@@ -123,11 +127,46 @@
                     & p{ color:var(--clr-navbar) !important; }
                 }
             }
+            & .cardPopup__input{
+                display:none;
+            }
+            & .cardPopup__label__icon{
+                width:var(--sizeIcon);
+                height:var(--sizeIcon);
+                position:relative;
+                &::before, &::after{
+                    content:'';
+                    width:1rem;                
+                    height:2px;
+                    position:absolute;
+                    background:var(--clr-title);
+                }
+                &::after{
+                    transform:rotate(90deg);
+                }
+            }
         }
         & .cardPopup__content{
-            width:var(--sizeIcon);
-            height:var(--sizeIcon);
-            background:pink;
+            height:0px;
+            display:grid;
+            gap:1rem;
+            text-align:start;
+            color:var(--clr-text);
+            overflow:hidden;
+            interpolate-size:allow-keywords;
+            transition:height .2s ease-in-out;
+            & h3{
+                font-size:1rem;
+                font-weight:500;
+            }
+        }
+        &:has(.cardPopup__input:checked){
+            & .cardPopup__label .cardPopup__label__icon::after{
+                height:0px;
+            }
+            & .cardPopup__content{
+                height:fit-content;
+            }
         }
     }
     .cardContent{
@@ -136,6 +175,5 @@
     }
     .cardList{
         padding-inline-start:2rem;
-        & li{}
     }
 }

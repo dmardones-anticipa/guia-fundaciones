@@ -28,11 +28,11 @@
 
         const secciones=[
             { id:"descripcion", nombre:"Descripción", contenido:"descripcion.html" },
-            { id:"paso-a-paso", nombre:"Paso a paso", pasos:[] },
-            { id:"estatutos", nombre:"Estatutos", pasos:[] },
-            { id:"gobernanza", nombre:"Gobernanza y buenas prácticas", pasos:[] },
-            { id:"guias", nombre:"Guías y recursos", pasos:[] },
-            { id:"faq", nombre:"Preguntas frecuentes", pasos:[] },
+            { id:"paso-a-paso", nombre:"Paso a paso", contenido:"paso-a-paso.html" },
+            { id:"estatutos", nombre:"Estatutos",contenido:"descripcion.html" },
+            { id:"gobernanza", nombre:"Gobernanza y buenas prácticas", contenido:"descripcion.html" },
+            { id:"guias", nombre:"Guías y recursos", contenido:"descripcion.html" },
+            { id:"faq", nombre:"Preguntas frecuentes", contenido:"descripcion.html" },
         ]
         const renderSteppers=(pasos=[])=>{
             if(!pasos.length){
@@ -66,7 +66,7 @@
                 </div>
             `;
         };
-        const COMPONENT_PATH='./components/soy-una-organizacion/crear-organizacion/';
+        const COMPONENT_PATH='./components/soy-una-organizacion/crear-organizacion/contenidos/';
         const selectSection=(index)=>{
             const item=secciones[index];
             if(!item) return;

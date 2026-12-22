@@ -37,6 +37,7 @@
                     width:0;
                 } */
                 & a, & > div{
+                    width:100%;
                     display:grid;
                     grid-template-rows:auto auto 1fr;
                     justify-items:center;
@@ -73,8 +74,9 @@
                         z-index:2;
                     }
                 }
-                & .step__label{
-                    padding-inline:var(--spacing-xs);
+                & > .step__label{
+                    width:100%;
+                    padding-inline:0.5rem;
                     display:grid;
                     grid-template-rows:subgrid;
                     grid-row:span 2;
@@ -159,6 +161,9 @@
             }
             &.vertical{
                 padding:1.5rem;
+                grid-auto-flow:row;
+                grid-auto-columns:1fr;
+                gap:1rem;
                 & .step{
                     &::before{
                         width:0;
@@ -171,6 +176,7 @@
                     }
                     & a, & > div{
                         grid-template-columns:auto 1fr;
+                        grid-template-rows:1fr;
                     }
                 }
             }

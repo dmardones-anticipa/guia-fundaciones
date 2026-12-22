@@ -41,6 +41,10 @@
                 flex-direction:column;
                 gap:var(--spacing-sm);
             }
+            & .footer__logo{
+                display:flex;
+                gap:0.5rem;
+            }
             & .footer__block{
                 font-size:1rem;
                 font-weight:400;

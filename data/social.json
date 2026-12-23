@@ -1,0 +1,28 @@
+{
+    "social":[
+        {
+            "id":"Facebook",
+            "name":"Facebook",
+            "url":"https://facebook.com",
+            "icon":"img/facebook.png"
+        },
+        {
+            "id":"X",
+            "name":"X",
+            "url":"https://x.com",
+            "icon":"img/twitterX.png"
+        },
+        {
+            "id":"Instagram",
+            "name":"Instagram",
+            "url":"https://instagram.com",
+            "icon":"img/instragram.png"
+        },
+        {
+            "id":"Correo",
+            "name":"EMail",
+            "url":"",
+            "icon":"img/email.png"
+        }
+    ]
+}

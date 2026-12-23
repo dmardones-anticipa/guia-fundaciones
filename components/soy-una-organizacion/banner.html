@@ -1,17 +1,24 @@
 <div class="bodySection">
     <div class="bannerGeneral">
-        <div class="breadcrumbs">
+        <div 
+            class="breadcrumbs"
+            aria-label="Ruta de navegación"
+            data-banner-breadcrums>
             <div class="breadcrumbs__links">
-                <a href="./index.html" class="link">
+                <a href="index.html" class="link" data-banner-home>
                     <p>Inicio</p>
                 </a>
-                <button class="link" disabled>
+                <a href="soy-una-organizacion.html" class="link" data-banner-section disabled>
                     <p>Soy una organización</p>
+                </a>
+                <button type="button" class="link" aria-current="page" data-banner-current disabled>
+                    <p></p>
                 </button>
             </div>
         </div>
         <div class="banner__conten">
-            <h1 data-slot>Soy una organización</h1>
+            <h1 data-banner-title></h1>
+            <p data-banner-description></p>
         </div>
     </div>
 </div>

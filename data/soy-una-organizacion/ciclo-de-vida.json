@@ -1,0 +1,28 @@
+{
+    "menu":[
+        {
+            "id":"crear",
+            "name":"Crear una organización",
+            "descrip":"Revisa los pasos para constituir una fundación, corporación u otra organización sin fines de lucro.",
+            "link":"soy-una-organizacion/crear-una-organizacion.html"
+        },
+        {
+            "id":"",
+            "name":"Financiamiento",
+            "descrip":"Encuentra fondos y conoce las alternativas para recibir donaciones.",
+            "link":"soy-una-organizacion/financiamiento.html"
+        },
+        {
+            "id":"",
+            "name":"Transparencia y rendición",
+            "descrip":"Comunica tu gestión y rinde cuenta de los recursos recibidos.",
+            "link":"soy-una-organizacion/transparencia-y-rendicion.html"
+        },
+        {
+            "id":"",
+            "name":"Cerrar una organización",
+            "descrip":"Revisa los pasos y obligaciones para un cierre responsable.",
+            "link":"soy-una-organizacion/cerrar-una-organizacion.html"
+        }
+    ]
+}

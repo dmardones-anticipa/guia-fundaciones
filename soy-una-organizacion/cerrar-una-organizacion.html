@@ -10,13 +10,35 @@
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
-    <header data-component="../layouts/header-layout-interno.html"></header>
+    <header data-component="layouts/header-layout.html"></header>
     <main>
-        <section class="celeste" data-component="../components/soy-una-organizacion/banner-cerrar-organizacion.html"></section>
-        <section data-component="../components/soy-una-organizacion/ciclo-de-vida-cerrar-organizacion.html"></section>
+        <section 
+            class="celeste" 
+            data-component="components/soy-una-organizacion/banner.html"
+            data-banner-title="Cerrar una organización"
+            data-banner-description="Conoce los pasos para dar forma a tu propósito y constituir una organización sin fines de lucro."
+            data-banner-crumb="Cerrar una organización">
+        </section>
+        <section 
+            data-component="components/soy-una-organizacion/ciclo-de-vida.html"
+            data-active-step="cerrar">
+        </section>
+        <section>
+            <div class="bodySection">
+                <div class="title">
+                    <h2>¿Cómo quieres financiar tu organización?</h2>
+                </div>
+                <div class="cardBody" data-component="components/soy-una-organizacion/crear-organizacion/cont-tipos-organizacion.html"></div>
+            </div>
+        </section>
+        <section></section>
     </main>
-    <footer data-component="../layouts/footer-layout.html"></footer>
-    <script src="./../js/accesibility.js"></script>
-    <script src="./../js/app.js"></script>
+    <footer data-component="./layouts/footer-layout.html"></footer>
+    <script src="../js/accesibility.js"></script>
+    <script src="../js/app.js"></script>
+    <script type="module" src="../js/menu.js"></script>
+    <script src="../js/stepper.js"></script>
+    <script src="../js/banner.js"></script>
+</body>
 </body>
 </html>

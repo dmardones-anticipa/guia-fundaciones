@@ -233,6 +233,11 @@
                     color:var(--clr-header-icon);
                     font-size:1.25rem !important;
                 }
+                & .sr_only{
+                    width:0;
+                    font-size:0rem !important;
+                    opacity:0;
+                }
                 &:has(#fontSmall){
                     & span{ transform:scale(00.7); }
                 }

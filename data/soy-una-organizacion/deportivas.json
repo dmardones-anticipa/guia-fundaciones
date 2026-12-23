@@ -1,0 +1,14 @@
+{
+    "name":"Organizaciones deportivas",
+    "description":"Club deportivo, Liga deportiva, Asociación deportiva local y regional, Consejo local de deportes, Federación y Confederación.",
+    "menu":[
+        {
+            "name":"Descripción",
+            "link":"descripcion.html"
+        },
+        {
+            "name":"Paso a paso",
+            "link":"paso-a-paso.html"
+        }
+    ]
+}

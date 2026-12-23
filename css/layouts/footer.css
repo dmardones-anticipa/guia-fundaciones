@@ -51,7 +51,6 @@
                 &:has(.footer__logo){
                     & .footer__logo{
                         width:100%;
-                        max-width:92px;
                         height:auto;
                         & img{
                             width:100%;

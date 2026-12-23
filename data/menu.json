@@ -1,0 +1,29 @@
+{
+    "menu":[
+        {
+            "id":"inicio",
+            "name":"inicio",
+            "link":""
+        },
+        {
+            "id":"organizacion",
+            "name":"Soy una organización",
+            "link":"soy-una-organizacion/crear-una-organizacion.html"
+        },
+        {
+            "id":"donar",
+            "name":"Quiero donar",
+            "link":"quiero-donar"
+        },
+        {
+            "id":"leyes",
+            "name":"Leyes de donación",
+            "link":"leyes-de-donacion"
+        },
+        {
+            "id":"ayuda",
+            "name":"Ayuda",
+            "link":"ayuda"
+        }
+    ]
+}

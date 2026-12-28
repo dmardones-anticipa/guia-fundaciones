@@ -6,22 +6,22 @@
         --color-alter:var(--color-gris-600);
         --background:var(--color-blanco);
 
-        --bg-header:var(--color-blanco);
-        --clr-header:var(--color-negro);
+        --bg-header:var(--color-gris-800);
+        --clr-header:var(--color-gris-50);
         --bdr-header:var(--color-gris-200);
         --clr-header-icon:var(--color-gris-300);
-        --clr-header-hover:var(--color-primario);
+        --clr-header-hover:var(--color-primario-claro-4);
         --bg-header-button:var(--color-primario);
         --clr-header-button:var(--color-blanco);
 
-        --bg-main:var(--color-blanco);
+        --bg-main:var(--color-gris-800);
         --bdr-main:var(--color-gris-300);
-        --bg-main-celeste:var(--color-primario-claro-1);
+        --bg-main-celeste:var(--color-primario-claro-4);
         --bdr-main:var(--color-gris-300);
-        --clr-title:var(--color-primario);
+        --clr-title:var(--color-primario-claro-4);
         --clr-title-alt:var(--color-primario-oscuro-3);
-        --clr-text:var(--color-gris-800);
-        --clr-text-soft:var(--color-gris-500);
+        --clr-text:var(--color-blanco);
+        --clr-text-soft:var(--color-gris-100);
 
         --bg-alert-exit:var(--color-exito-claro-1);
         --clr-alert-exit:var(--color-exito-oscuro-3);
@@ -42,16 +42,21 @@
         --bg-alert-neutral:var(--color-gris-50);
         --clr-alert-neutral:var(--color-gris-700);
 
-        --bg-step:var(--color-blanco);
-        --clr-step:var(--color-primario);
-        --bdr-step:var(--color-primario-oscuro-3);
+        --bg-step:var(--color-gris-800);
+        --clr-step:var(--color-primario-claro-4);
+        --bdr-step:var(--color-primario-claro-5);
 
-        --clr-breascrums:var(--color-primario);
-        --clr-breascrums-disabled:var(--color-primario-oscuro-3);
+        --clr-navbar:var(--color-gris-200);
+        --bdr-navbar:var(--color-gris-200);
+        --bg-navbar-hover:var(--color-primario-claro-5);
+        --clr-navbar-active:var(--color-primario-claro-4);
+
+        --clr-breascrums:var(--color-primario-claro-1);
+        --clr-breascrums-disabled:var(--color-primario-claro-2);
 
         --bg-card-icon:var(--color-primario-claro-2);
         --clr-card-icon:var(--color-primario-oscuro-1);
-        --bg-card-active:var(--color-primario-claro-1);
+        --bg-card-active:var(--color-primario-claro-4);
 
         --bg-cardIcon-green:var(--color-exito-claro-1);
         --clr-cardIcon-green:var(--color-exito-oscuro-3);

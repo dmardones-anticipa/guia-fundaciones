@@ -4,7 +4,7 @@
 
         --color:var(--color-negro);
         --color-alter:var(--color-gris-600);
-        --background:var(--color-blanco);
+        --background:var(--color-gris-600);
 
         --bg-header:var(--color-gris-800);
         --clr-header:var(--color-gris-50);
@@ -30,13 +30,10 @@
 
         --bg-alert-error:var(--color-error-claro-1);
         --clr-alert-error:var(--color-error-oscuro-3);
-        
         --bg-alert-warning:var(--color-advertencia-claro-1);
         --clr-alert-warning:var(--color-advertencia-oscuro-3);
-
         --bg-alert-success:var(--color-exito-claro-1);
         --clr-alert-success:var(--color-exito-oscuro-3);
-
         --bg-alert-passive:var(--color-gris-600);
         --clr-alert-passive:var(--color-gris-200);
         --bg-alert-neutral:var(--color-gris-50);
@@ -63,11 +60,15 @@
         --bg-cardIcon-violet:var(--color-morado-100);
         --clr-cardIcon-violet:var(--color-morado-500);
 
+        --bg-thead:var(--color-primario-claro-5);
+        --clr-thead:var(--color-blanco);
+        --bdr-tr:var(--color-gris-200);
+
         --bg-button:var(--color-primario);
         --clr-button:var(--color-blanco);
         --bg-button-hover:var(--color-primario-oscuro-2);
 
-        --bg-toogle:var(--color-gris-100);
+        --bg-toogle:var(--color-gris-400);
         --bg-toogle-activ:var(--color-exito-oscuro-1);
 
         --bg-footer:var(--color-primario-oscuro-4);

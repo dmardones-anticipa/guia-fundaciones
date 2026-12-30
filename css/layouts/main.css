@@ -12,6 +12,10 @@
         &.celeste{
             padding-block:clamp(1.5rem, 3.5vw, 3rem);
             background:var(--bg-main-celeste);
+            color:var(--clr-main-celeste);
+            /* & .title{
+                color:var(--clr-main-celeste);
+            } */
         }
     }
     .bodySection{

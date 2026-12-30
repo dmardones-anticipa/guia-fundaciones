@@ -14,9 +14,15 @@
         --bg-header-button:var(--color-primario);
         --clr-header-button:var(--color-blanco);
 
+        --bg-banner:var(--color-primario-claro-1);
+        --clr-banner-base:var(--color-primario);
+        --clr-banner-title:var(--color-primario-oscuro-3);
+        --clr-banner-text:var(--color-gris-800);
+
         --bg-main:var(--color-blanco);
         --bdr-main:var(--color-gris-300);
         --bg-main-celeste:var(--color-primario-claro-1);
+        --clr-main-celeste:var(--color-primario);
         --bdr-main:var(--color-gris-300);
         --clr-title:var(--color-primario);
         --clr-title-alt:var(--color-primario-oscuro-3);
@@ -73,7 +79,7 @@
         --bg-toogle:var(--color-gris-100);
         --bg-toogle-activ:var(--color-exito-oscuro-1);
 
-        --bg-footer:var(--color-primario-oscuro-4);
+        --bg-footer:var(--color-primario-oscuro-5);
         --clr-footer:var(--color-blanco);
     }
 }

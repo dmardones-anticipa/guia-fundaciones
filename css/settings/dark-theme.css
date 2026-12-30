@@ -6,7 +6,7 @@
         --color-alter:var(--color-gris-600);
         --background:var(--color-gris-600);
 
-        --bg-header:var(--color-gris-800);
+        --bg-header:var(--color-gris-900);
         --clr-header:var(--color-gris-50);
         --bdr-header:var(--color-gris-200);
         --clr-header-icon:var(--color-gris-300);
@@ -14,12 +14,19 @@
         --bg-header-button:var(--color-primario);
         --clr-header-button:var(--color-blanco);
 
-        --bg-main:var(--color-gris-800);
+        --bg-banner:var(--color-primario-claro-1);
+        --clr-banner-base:var(--color-primario);
+        --clr-banner-title:var(--color-primario-oscuro-3);
+        --clr-banner-text:var(--color-gris-800);
+
+        --bg-main:var(--color-gris-900);
         --bdr-main:var(--color-gris-300);
-        --bg-main-celeste:var(--color-primario-claro-4);
+        --bg-main-celeste:var(--color-primario-claro-3);
+        --clr-main-celeste:var(--color-primario-claro-1);
         --bdr-main:var(--color-gris-300);
         --clr-title:var(--color-primario-claro-4);
         --clr-title-alt:var(--color-primario-oscuro-3);
+        --clr-title-dark:var(--color-primario-oscuro-2);
         --clr-text:var(--color-blanco);
         --clr-text-soft:var(--color-gris-100);
 
@@ -72,7 +79,7 @@
         --bg-toogle:var(--color-gris-400);
         --bg-toogle-activ:var(--color-exito-oscuro-1);
 
-        --bg-footer:var(--color-primario-oscuro-4);
+        --bg-footer:var(--color-primario-oscuro-5);
         --clr-footer:var(--color-blanco);
     }
 }

@@ -15,7 +15,6 @@
             grid-auto-columns:minmax(0, 1fr);
             align-items:start;
             list-style:none;
-            /* border:1px solid var(--bdr-main); */
             border-radius:0.5rem;
             & .step{
                 counter-increment:step-counter;
@@ -31,11 +30,6 @@
                 }
                 &::before{ left:0; }
                 &::after{ right:0; }
-
-               /*  &:first-child::before, 
-                &:last-child::after{
-                    width:0;
-                } */
                 & a, & > div{
                     width:100%;
                     display:grid;
@@ -74,7 +68,7 @@
                         z-index:2;
                     }
                 }
-                & > .step__label{
+                & .step__label{
                     width:100%;
                     padding-inline:0.5rem;
                     display:grid;
@@ -85,14 +79,14 @@
                     text-align:center;
                     & h3{
                         width:fit-content;
-                        color:var(--bdr-step);
+                        color:var(--clr-step-text);
                         font-size:1.25rem;
                         font-weight:500;
                         border-bottom:1px solid var(--bdr-step);
                         align-self:end;
                     }
                     & p{
-                        color:var(--clr-text);
+                        color:var(--clr-step-text);
                         font-weight:400;
                     }
                 }

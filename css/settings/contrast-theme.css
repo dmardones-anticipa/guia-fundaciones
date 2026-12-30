@@ -43,6 +43,7 @@
         --bg-step:var(--negro);
         --clr-step:var(--cyan);
         --bdr-step:var(--cyan);
+        --clr-step-text:var(--blanco);
 
         --clr-navbar:var(--cyan);
         --bdr-navbar:var(--blanco);

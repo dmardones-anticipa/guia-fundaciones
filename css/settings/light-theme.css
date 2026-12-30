@@ -43,6 +43,7 @@
         --bg-step:var(--color-blanco);
         --clr-step:var(--color-primario);
         --bdr-step:var(--color-primario-oscuro-3);
+        --clr-step-text:var(--color-gris-800);
 
         --clr-navbar:var(--color-gris-600);
         --bdr-navbar:var(--color-gris-200);

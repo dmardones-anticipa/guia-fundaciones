@@ -26,6 +26,7 @@
             }
         }
         & p{
+            color:var(--clr-text);
             font-size:1rem;
             font-weight:600;
         }

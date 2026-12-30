@@ -1,4 +1,4 @@
-@layer setting{
+@layer theme{
     :root[data-theme='light']{
         color-scheme:light;
         

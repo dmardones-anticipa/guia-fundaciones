@@ -159,26 +159,10 @@
         --color-grafico-divergente-10: #DC2D2A;
         --color-grafico-divergente-11: #9D0024;
 
-        /* =====================================================
-            2. Alias de compatibilidad (evitar en código nuevo)
-        ===================================================== */
-
-        /* =====================================================
-            3. TOKENS SEMÁNTICOS - TEMA LIGHT (Por defecto)
-        ===================================================== */
-        
-    }
-    /* =====================================================
-        4. TEMA DARK (Activado por atributo o sistema)
-    ===================================================== */
-    :root[data-theme='dark']{
-        color-scheme:dark;
-    }
-
-    /* =====================================================
-        5. TEMA ALTO CONTRASTE (Light / Dark High Contrast)
-    ===================================================== */
-    :root[data-contrast='high']{
-        color-scheme:dark;
+        /*---------- Alto contraste ----------*/
+        --blanco:#ffffff;
+        --negro:#000000;
+        --amarillo:#ffff00;
+        --cyan:#00ffff;
     }
 }

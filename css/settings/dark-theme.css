@@ -1,4 +1,4 @@
-@layer setting{
+@layer theme{
     :root[data-theme='dark']{
         color-scheme:dark;
 
@@ -56,7 +56,7 @@
 
         --bg-card-icon:var(--color-primario-claro-2);
         --clr-card-icon:var(--color-primario-oscuro-1);
-        --bg-card-active:var(--color-primario-claro-4);
+        --bg-card-active:var(--color-primario-claro-5);
 
         --bg-cardIcon-green:var(--color-exito-claro-1);
         --clr-cardIcon-green:var(--color-exito-oscuro-3);

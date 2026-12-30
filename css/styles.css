@@ -1,10 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+/* @layer setting, reset, base, theme, contrast, layout, components, utilities; */
+
 /* Configuración y variables de tema */
 @import "./settings/colors.css";
 @import "./settings/light-theme.css";
 @import "./settings/dark-theme.css";
-@import "./settings/contrast-theme.css";
+@import "./settings/contras-theme.css";
 @import "./settings/variables.css";
 
 /* Reset del navegador */
@@ -34,4 +36,4 @@
 
 @import "./utilities/helpers.css";
 
-@layer setting, reset, base, layout, components, utilities;
+@layer setting, reset, base, theme, contrast, layout, components, utilities;
